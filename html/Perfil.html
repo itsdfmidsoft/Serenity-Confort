@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Perfil de usuario | Serenity Confort </title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link type="text/css" rel="stylesheet" href="/materialize/css/materialize.min.css" media="screen,projection" />
+
+    <link rel="stylesheet" href="/materialize/css/Theme.css">
+    <link rel="stylesheet" href="/materialize/css/Perfil.css">
+
+    <link rel="alternate" href="" hreflang="es-ES">
+    <link rel="canonical" href="">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6a6af0">
+    <meta name="description"
+        content="Accede a tu perfil de Serenity Confort para consultar tu información personal y administrar la configuración de tu cuenta de forma rápida y segura.">
+
+    <link rel="icon" type="img/png" sizes="128x128" href="/materialize/img/Logo SC 512.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-container">
+
+            <img src="/materialize/img/Logo SC 512.png" class="logo" id="Icono_SC" title="Serenity Confort"
+                alt="Logo de Serenity Confort">
+
+            <h1 class="titulo">
+
+                <span class="serenity"> Serenity </span>
+
+                <span class="confort"> Confort </span>
+
+            </h1>
+
+        </div>
+
+        <!-- Menú de usuario -->
+
+        <div class="header-icons">
+
+            <!-- Inicio -->
+            <a href="SerenityPlaces.html" class="icon-btn active">
+                <i data-lucide="home"></i>
+            </a>
+
+            <!-- Notificaciones -->
+            <div class="notifications-menu">
+
+                <button class="icon-btn notification-btn" id="btnNotifications">
+
+                    <i data-lucide="bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="notifications-dropdown">
+
+                    <h4> Notificaciones </h4>
+
+                    <div class="dropdown-divider"></div>
+
+                    <div class="empty-notifications">
+
+                        <i data-lucide="bell-off"></i>
+
+                        <p> No tienes notificaciones. </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Perfil -->
+            <div class="profile-menu">
+
+                <button class="profile-btn" id="btnProfile">
+
+                    <div class="profile-avatar" id="profileAvatar"></div>
+
+                    <i data-lucide="chevron-down"></i>
+
+                </button>
+
+                <div class="profile-dropdown">
+
+                    <div class="dropdown-header">
+
+                        <div class="profile-avatar large" id="profileAvatarLarge"></div>
+
+                        <div>
+
+                            <h4 id="profileName"></h4>
+
+                            <span id="profileRole"></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="dropdown-divider"></div>
+
+                    <a href="Mis_reservas.html">
+
+                        <i data-lucide="calendar-range"></i>
+
+                        Mis reservas
+
+                    </a>
+
+                    <a href="Menú_Admin.html" id="adminPanel">
+
+                        <i data-lucide="layout-dashboard"></i>
+
+                        Panel Administrador
+
+                    </a>
+
+                    <a href="Menú_Dev.html" id="developerPanel">
+
+                        <i data-lucide="shield-user"></i>
+
+                        Panel Desarrollador
+
+                    </a>
+
+                    <a href="#" id="logoutBtn" class="logout">
+
+                        <i data-lucide="log-out"></i>
+
+                        Cerrar sesión
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!--Configuración-->
+            <div class="settings-menu">
+
+                <button class="icon-btn" id="btnSettings">
+
+                    <i data-lucide="settings"></i>
+
+                </button>
+
+                <div class="settings-dropdown">
+
+                    <!-- Vista Principal -->
+                    <div class="settings-view active" id="settings-main">
+
+                        <h4> Configuración </h4>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button data-target="settings-theme">
+
+                            <i data-lucide="moon"></i>
+
+                            Tema
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-appearance">
+
+                            <i data-lucide="palette"></i>
+
+                            Apariencia
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-language">
+
+                            <i data-lucide="languages"></i>
+
+                            Idioma
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-accessibility">
+
+                            <i data-lucide="accessibility"></i>
+
+                            Accesibilidad
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-about">
+
+                            <i data-lucide="circle-help"></i>
+
+                            Acerca de
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- Vista Tema -->
+                    <div class="settings-view" id="settings-theme">
+
+                        <button class="back-btn" data-back>
+
+                            <i data-lucide="arrow-left"></i>
+
+                            Tema
+
+                        </button>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button class="settings-option active-theme" data-theme="light">
+
+                            <div class="option-left">
+
+                                <i data-lucide="sun"></i>
+
+                                <span> Claro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="dark">
+
+                            <div class="option-left">
+
+                                <i data-lucide="moon-star"></i>
+
+                                <span> Oscuro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="auto">
+
+                            <div class="option-left">
+
+                                <i data-lucide="monitor"></i>
+
+                                <span> Automático </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- =========================================================
+                        FUNCIONALIDADES PENDIENTES
+
+                        Estas opciones forman parte de la configuración prevista
+                        para Serenity Confort, pero no fueron implementadas en
+                        esta versión debido al alcance del proyecto y al tiempo
+                        disponible.
+
+                        Se implementarán en futuras versiones.
+
+                        Funciones pendientes:
+                        - Idioma
+                        - Accesibilidad
+                        - Apariencia
+                        - Seguridad
+                        - Acerca de
+
+                        <div class="settings-view" id="settings-appearance"></div>
+                        <div class="settings-view" id="settings-language"></div>
+                        <div class="settings-view" id="settings-accessibility"></div>
+                        <div class="settings-view" id="settings-about"></div>
+
+                        ========================================================= -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="catalog-subtitle-bar">
+
+        <p class="catalog-subtitle"> Consulta la información de tu cuenta </p>
+
+    </div>
+
+    <main class="profile-container">
+
+        <!--Información Principal-->
+        <section class="profile-card">
+
+            <h2 class="profile-title"> Perfil </h2>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-photo">
+
+                <i data-lucide="user-round"></i>
+
+            </div>
+
+            <div class="profile-info">
+
+                <!-- Nombre -->
+                <h3 class="profile-name" id="profileNameCard"> David </h3>
+
+                <div class="role-badges">
+
+                    <span class="role-badge usuario">
+
+                        <i data-lucide="badge-check"></i>
+
+                        Usuario
+
+                    </span>
+
+                    <span class="role-badge admin">
+
+                        <i data-lucide="crown"></i>
+
+                        Administrador
+
+                    </span>
+
+                    <span class="role-badge developer">
+
+                        <i data-lucide="code-2"></i>
+
+                        Desarrollador
+
+                    </span>
+
+                </div>
+
+                <!-- Información del usuario -->
+                <div class="profile-summary">
+
+                    <!-- Correo -->
+                    <div class="summary-card summary-email summary-wide">
+
+                        <div class="summary-icon">
+
+                            <i data-lucide="mail"></i>
+
+                        </div>
+
+                        <div class="summary-content">
+
+                            <span class="summary-label"> Correo electrónico </span>
+
+                            <p class="summary-value" id="profileEmail"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Segunda fila -->
+                    <div class="summary-row">
+
+                        <!-- Miembro desde -->
+                        <div class="summary-card summary-member">
+
+                            <div class="summary-icon">
+
+                                <i data-lucide="calendar-days"></i>
+
+                            </div>
+
+                            <div class="summary-content">
+
+                                <span class="summary-label"> Miembro desde </span>
+
+                                <p class="summary-value"> Agosto 2026 </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Estado -->
+                        <div class="summary-card summary-status">
+
+                            <div class="summary-icon">
+
+                                <i data-lucide="shield-check"></i>
+
+                            </div>
+
+                            <div class="summary-content">
+
+                                <span class="summary-label"> Estado de cuenta </span>
+
+                                <p class="summary-value"> Cuenta verificada </p>
+
+                            </div>
+
+                            <div class="summary-check">
+
+                                <i data-lucide="check"></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="profile-footer">
+
+                    <div class="profile-footer-bg">
+
+                        <svg class="footer-wave" viewBox="0 0 1000 120" preserveAspectRatio="none">
+
+                            <path d="
+                                M0,80
+                                C180,10 320,10 500,60
+                                C680,110 820,10 1000,80
+                                L1000,0
+                                L0,0
+                                Z">
+                            </path>
+
+                        </svg>
+
+                        <i class="footer-sparkles" data-lucide="sparkles"></i>
+
+                        <span> Cada viaje comienza con una reserva </span>
+
+                    </div>
+
+                </div>
+
+        </section>
+
+        <!--Panel Lateral-->
+        <aside class="profile-sidebar">
+
+            <section class="calendar-card">
+
+                <div class="card-header">
+
+                    <!-- Calendario -->
+                    <h2 class="calendar-title"> Calendario </h2>
+
+                    <div class="calendar-divider"></div>
+
+                </div>
+
+                <div class="calendar-container" id="calendar">
+
+                    <!--JavaScript genera el calendario aquí-->
+
+                </div>
+
+                <section class="calendar-summary">
+
+                    <h3> Próxima reserva </h3>
+
+                    <div class="summary-empty">
+
+                        <i data-lucide="calendar-search"></i>
+
+                        <p> No tienes reservas próximas. </p>
+
+                        <span>
+                            Explora nuestros apartamentos para encontrar
+                            tu siguiente estancia.
+                        </span>
+
+                    </div>
+
+                    <!-- Estado con próxima reserva -->
+                    <div class="reservation-summary hidden" >
+
+                        <div class="reservation-summary-icon">
+
+                            <i data-lucide="building-2"></i>
+
+                        </div>
+
+                        <div class="reservation-summary-content">
+
+                            <h4 class="reservation-title"> Apartamento </h4>
+
+                            <p class="reservation-location"></p>
+
+                            <p class="reservation-dates"></p>
+
+                            <p class="reservation-guests"></p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+    <!--=========================================
+        FOOTER
+    =========================================-->
+
+    <footer class="footer">
+        <p> © 2026 Serenity Confort </p>
+    </footer>
+
+    <!--=========================================
+        SCRIPTS
+    =========================================-->
+
+    <script src="/materialize/js/materialize.min.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="/materialize/js/roles.js"></script>
+    <script src="/materialize/js/theme.js"></script>
+    <script src="/materialize/js/navbar.js"></script>
+    <script src="/materialize/js/calendario.js"></script>
+    <script src="/materialize/js/auth.js"></script>
+    <script src="/materialize/js/perfil.js"></script>
+
+    <script>
+        lucide.createIcons(); 
+    </script>
+
+</body>
+
+</html>

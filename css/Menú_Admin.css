@@ -1,0 +1,1819 @@
+/*=========================================
+  HEADER PRINCIPAL / NAVBAR
+=========================================*/
+.navbar {
+  position: sticky;
+}
+
+/*=========================================
+  SUBTITLE NAVBAR
+=========================================*/
+.catalog-subtitle-bar {
+  margin-top: -15px;
+}
+
+.catalog-subtitle {
+  padding-left: 130px;
+}
+
+/*=========================================
+  PANEL ADMINISTRATIVO
+=========================================*/
+.admin-page {
+  max-width: 1400px;
+  margin: 15px auto;
+  padding: 0 35px 40px;
+  animation: fadeUp .5s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-header {
+  margin: 42px 0 50px;
+  padding: 24px 30px;
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  box-shadow: var(--glass-shadow);
+}
+
+.admin-title {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.admin-title h2 {
+  margin: 0;
+  margin-bottom: 10px;
+  font-family: "DM Serif Display", serif;
+  font-size: 2.3rem;
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--text);
+}
+
+.admin-title-icon {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: var(--card-icon-bg);
+  color: var(--primary);
+}
+
+.admin-title-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.admin-title p {
+  margin: 0;
+  max-width: 760px;
+  color: var(--text-secondary);
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.admin-title-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/*=========================================
+  PANEL DE USUARIOS
+=========================================*/
+
+.panel-header h3,
+.validation-header h3,
+.reservation-card-header h3,
+.checklist-header h3 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.panel-header svg,
+.validation-header svg,
+.reservation-card-header svg,
+.checklist-header svg {
+  width: 34px;
+  height: 34px;
+  color: var(--card-icon-color);
+  flex-shrink: 0;
+}
+
+/*=========================================
+  TARJETAS DE ESTADÍSTICAS
+=========================================*/
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+  margin-bottom: 50px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 28px;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+  transition: .30s ease;
+  user-select: none;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--card-hover-shadow);
+}
+
+.stat-icon {
+  width: 62px;
+  height: 62px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 18px;
+  background: var(--card-icon-bg);
+}
+
+.stat-icon svg {
+  width: 30px;
+  height: 30px;
+  color: var(--card-icon-color);
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-info h3 {
+  margin: 0;
+  font-size: 2rem;
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+}
+
+.stat-info span {
+  margin-top: 4px;
+  color: var(--text-secondary);
+  font-family: "Poppins", sans-serif;
+  font-size: .95rem;
+}
+
+/*=========================================
+  CONTENIDO PRINCIPAL
+=========================================*/
+.admin-content {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 30px;
+  margin-bottom: 48px;
+  align-items: start;
+}
+
+/*=========================================
+  PANEL DE USUARIOS
+=========================================*/
+.users-panel {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.panel-header::before,
+.panel-header::after {
+  content: "";
+  flex: 1;
+  max-width: 110px;
+  height: 2px;
+  background: linear-gradient(90deg,
+      transparent,
+      var(--divider-color));
+}
+
+.panel-header::after {
+  transform: scaleX(-1);
+}
+
+.users-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+/*=========================================
+  BUSCADOR DE USUARIOS
+=========================================*/
+.users-search-box,
+.reservation-search-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  height: 58px;
+  padding: 0 20px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  transition: .30s ease;
+}
+
+.users-search-box:hover,
+.reservation-search-box:hover {
+  border-color: var(--interactive-border-hover);
+}
+
+.users-search-box:focus-within,
+.reservation-search-box:focus-within {
+  background: var(--surface-hover);
+  border-color: var(--primary);
+  box-shadow: var(--focus-ring);
+}
+
+.users-search-box svg,
+.reservation-search-box svg {
+  width: 20px;
+  height: 20px;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: .30s ease;
+}
+
+.users-search-box:focus-within svg,
+.reservation-search-box:focus-within svg {
+  color: var(--primary);
+}
+
+.users-search-box input,
+.reservation-search-box input {
+  flex: 1;
+  height: 100%;
+  margin: 0 !important;
+  border: none !important;
+  outline: none;
+  box-shadow: none !important;
+  background: transparent !important;
+  font-family: "Poppins", sans-serif;
+  font-size: .96rem;
+  color: var(--text);
+}
+
+.users-search-box input::placeholder,
+.reservation-search-box input::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+.users-search-box input:focus,
+.reservation-search-box input:focus {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.users-search-box input:not([type]):focus,
+.users-search-box input[type=text]:focus,
+.users-search-box input[type=search]:focus,
+.reservation-search-box input:not([type]):focus,
+.reservation-search-box input[type=text]:focus,
+.reservation-search-box input[type=search]:focus {
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+.user-details {
+  display: none;
+}
+
+/*=========================================
+  ESTADO VACÍO DE USUARIOS
+=========================================*/
+.users-empty {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 42px 24px;
+  text-align: center;
+  user-select: none;
+}
+
+.users-empty svg {
+  width: 42px;
+  height: 42px;
+  color: var(--text-secondary);
+}
+
+.users-empty p {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: .95rem;
+  color: var(--text-secondary);
+}
+
+/*=========================================
+  LISTA DE USUARIOS
+=========================================*/
+.users-container {
+  display: flex;
+  flex-direction: column;
+  max-height: 650px;
+  gap: 20px;
+  padding-right: 6px;
+}
+
+.users-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.users-container::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 20px;
+}
+
+.users-container::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: .30s ease;
+  user-select: none;
+}
+
+.user-card:hover {
+  transform: translateX(6px);
+  box-shadow: var(--module-hover-shadow);
+  border-color: var(--interactive-border-hover);
+}
+
+.user-card.active {
+  background: var(--selected-bg);
+  border-color: var(--selected-border);
+  box-shadow: var(--module-active-shadow);
+}
+
+.user-arrow {
+  transition: .30s ease;
+}
+
+.user-card.active .user-arrow {
+  color: var(--primary-dark);
+  transform: translateX(3px);
+}
+
+.user-avatar {
+  width: 62px;
+  height: 62px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background: var(--card-icon-bg);
+  transition: .30s;
+}
+
+.user-avatar svg {
+  width: 30px;
+  height: 30px;
+  color: var(--card-icon-color);
+}
+
+.user-card.active .user-avatar {
+  background: var(--module-active-bg);
+}
+
+.user-card.active .user-avatar svg {
+  color: var(--avatar-text);
+}
+
+.user-data {
+  flex: 1;
+}
+
+.user-data h4 {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.user-data span {
+  display: block;
+  margin-top: 5px;
+  font-size: .9rem;
+  color: var(--text-secondary);
+}
+
+.user-arrow {
+  width: 22px;
+  height: 22px;
+  color: var(--text-secondary);
+  transition: .30s;
+}
+
+.user-card:hover .user-arrow {
+  transform: translateX(4px);
+  color: var(--primary-dark);
+}
+
+.user-card.active .user-arrow {
+  color: var(--primary-dark);
+}
+
+/*=========================================
+  INFORMACIÓN DEL USUARIO
+=========================================*/
+.admin-details {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: var(--card-shadow);
+}
+
+.details-toolbar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 42px;
+}
+
+.details-toolbar h3 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.details-toolbar h3 svg {
+  width: 34px;
+  height: 34px;
+  color: var(--primary);
+}
+
+.details-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.details-avatar {
+  width: 82px;
+  height: 82px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 22px;
+  background: var(--avatar-gradient);
+  flex-shrink: 0;
+}
+
+.details-avatar svg {
+  width: 42px;
+  height: 42px;
+  color: var(--avatar-text);
+}
+
+.details-info {
+  flex: 1;
+}
+
+.details-info h2 {
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.details-info p {
+  margin-top: 8px;
+  color: var(--text-secondary);
+  font-family: "Poppins", sans-serif;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.detail-box {
+  background: var(--surface-secondary);
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  transition: .30s;
+  user-select: none;
+}
+
+.detail-box:hover {
+  background: var(--card);
+  border-color: var(--interactive-border-hover);
+  box-shadow: var(--shadow-soft);
+}
+
+.detail-box label {
+  display: block;
+  margin-bottom: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: .85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  color: var(--text-secondary);
+}
+
+.detail-box span {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+/*=========================================
+  ESTADO VACÍO
+=========================================*/
+.empty-user {
+  max-width: 420px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: fadeUp .45s ease;
+}
+
+.empty-user-icon {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: var(--card-icon-bg);
+  box-shadow: var(--card-icon-glow);
+}
+
+.empty-user-icon svg {
+  width: 46px;
+  height: 46px;
+  color: var(--card-icon-color);
+}
+
+.empty-user h3 {
+  margin: 0 0 14px;
+  font-family: "DM Serif Display", serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.empty-user p {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+/*=========================================
+  ACTIVIDAD RECIENTE
+=========================================*/
+.activity-card {
+  background: var(--surface-secondary);
+  border-radius: 20px;
+  padding: 26px;
+  border: 1px solid var(--border);
+  user-select: none;
+}
+
+.activity-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 24px;
+  font-family: "DM Serif Display", serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.activity-card h3 svg {
+  width: 26px;
+  height: 26px;
+  color: var(--primary-dark);
+}
+
+.activity-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.activity-card li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  border-radius: 16px;
+  font-family: "Poppins", sans-serif;
+  color: var(--text-muted);
+  line-height: 1.6;
+  transition: .30s ease;
+  user-select: none;
+}
+
+.activity-card li:hover {
+  background: var(--card);
+  transform: translateX(4px);
+}
+
+.activity-card li svg {
+  width: 22px;
+  height: 22px;
+  color: var(--primary-dark);
+  flex-shrink: 0;
+}
+
+.activity-card li:not(:last-child) {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 22px;
+}
+
+/*=========================================
+  PRÓXIMAS LLEGADAS
+=========================================*/
+.arrival-preview {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 30px;
+}
+
+.arrival-counter {
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.arrival-list {
+  display: flex;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+.arrival-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.arrival-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 18px;
+  width: 100%;
+  max-width: 100%;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.arrival-card:hover {
+  transform: translateY(-2px);
+  background: var(--interactive-card-hover);
+  border-color: var(--interactive-border-hover);
+  box-shadow: var(--shadow-soft);
+}
+
+.arrival-badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+.arrival-badge.today {
+  background: var(--arrival-today-bg);
+  color: var(--arrival-today-color);
+}
+
+.arrival-badge.tomorrow {
+  background: var(--arrival-tomorrow-bg);
+  color: var(--arrival-tomorrow-color);
+}
+
+.arrival-badge.future {
+  background: var(--arrival-future-bg);
+  color: var(--arrival-future-color);
+}
+
+.arrival-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  border: 1px solid var(--interactive-border-hover);
+  color: var(--card-icon-color);
+  flex-shrink: 0;
+}
+
+.arrival-icon svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+}
+
+.arrival-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.arrival-info strong {
+  color: var(--card-title);
+}
+
+.arrival-info h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--card-title);
+}
+
+.arrival-info svg {
+  width: 20px;
+  height: 20px;
+  color: var(--primary-color);
+
+}
+
+.arrival-info span {
+  font-size: .92rem;
+  color: var(--card-subtitle);
+  line-height: 1.5;
+}
+
+.arrival-note {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 14px;
+  color: var(--card-subtitle);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: .9rem;
+}
+
+.arrival-note strong {
+  color: var(--text);
+}
+
+.arrival-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  color: var(--card-title);
+  font-size: .88rem;
+  font-weight: 600;
+  transition: .2s;
+}
+
+.arrival-empty {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px;
+  border: 2px dashed var(--card-border);
+  border-radius: 18px;
+  color: var(--text-secondary);
+  font-size: .95rem;
+  text-align: center;
+}
+
+/*=========================================
+  VALIDACIÓN DE RESERVAS
+=========================================*/
+.reservation-module {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.reservation-validation,
+.reservation-card,
+.checklist-card {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: var(--card-shadow);
+}
+
+.reservation-results {
+  display: none;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.reservation-card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+/*=========================================
+  ENCABEZADO DE VALIDACIÓN
+=========================================*/
+.validation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+/*=========================================
+  BUSCADOR DE RESERVAS
+=========================================*/
+.reservation-search {
+  margin-top: 22px;
+}
+
+/*=========================================
+  ESTADO VACÍO DE RESERVAS
+=========================================*/
+.empty-reservation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 340px;
+  padding: 40px;
+  background: var(--card);
+  border-radius: 22px;
+  box-shadow: var(--card-shadow);
+}
+
+.empty-reservation-icon {
+  width: 88px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  border-radius: 50%;
+  background: var(--card-icon-bg);
+}
+
+.empty-reservation-icon svg {
+  width: 42px;
+  height: 42px;
+  color: var(--card-icon-color);
+}
+
+.empty-reservation h3 {
+  margin: 0 0 14px;
+  font-family: "DM Serif Display", serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.empty-reservation p {
+  max-width: 480px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/*=========================================
+  DETALLES DE LA RESERVA
+=========================================*/
+.reservation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.reservation-item {
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px 22px;
+  transition: .30s ease;
+  user-select: none;
+}
+
+.reservation-item:hover {
+  background: var(--card-bg);
+  border-color: var(--interactive-border-hover);
+  box-shadow: var(--shadow-soft);
+}
+
+.reservation-item label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: "Poppins", sans-serif;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.reservation-item span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.reservation-item svg {
+  width: 18px;
+  height: 18px;
+  color: var(--primary-dark);
+  flex-shrink: 0;
+}
+
+.reservation-observations {
+  grid-column: span 2;
+}
+
+.reservation-observations span {
+  display: block;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/*=========================================
+  CONFIRMACIÓN DE INGRESO
+=========================================*/
+/*---------- Encabezado ----------*/
+.checklist-header {
+  margin-bottom: 30px;
+}
+
+.checklist-header p {
+  margin: 12px 0 0;
+  padding-left: 48px;
+  font-family: "Poppins", sans-serif;
+  font-size: .95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/*---------- Items ----------*/
+.check-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 24px;
+  margin-bottom: 18px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  cursor: default;
+  transition: .30s ease;
+  user-select: none;
+}
+
+.check-item:hover {
+  background: var(--card-bg);
+  border-color: var(--interactive-border-hover);
+  box-shadow: var(--shadow-soft);
+}
+
+.check-content {
+  flex: 1;
+}
+
+.check-content h4 {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.check-content p {
+  margin: 6px 0 0;
+  font-family: "Poppins", sans-serif;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.check-item input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.check-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--interactive-border-hover);
+  transition: .30s ease;
+}
+
+.check-icon svg {
+  width: 22px;
+  height: 22px;
+  color: transparent;
+  transition: .30s ease;
+}
+
+.check-item input:checked+.check-icon {
+  background: var(--action-btn-bg);
+  border-color: var(--primary-dark);
+}
+
+.check-item input:checked+.check-icon svg {
+  color: var(--card);
+}
+
+.check-item:has(input:checked) {
+  background: var(--selected-bg);
+  border-color: var(--selected-border);
+  box-shadow: var(--shadow-soft);
+}
+
+/*---------- Divisor ----------*/
+.checklist-divider {
+  height: 1px;
+  margin: 28px 0;
+  background: var(--divider-color);
+}
+
+/*---------- Botón ----------*/
+.checklist-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.checklist-card .primary-btn {
+  width: 280px;
+}
+
+.checkin-info {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: var(--success);
+  font-weight: 500;
+}
+
+/*=========================================
+  BOTÓN DESHABILITADO
+=========================================*/
+.primary-btn:disabled {
+  background: var(--surface-secondary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  cursor: not-allowed;
+  opacity: .75;
+  box-shadow: none;
+  transform: none;
+}
+
+.primary-btn:disabled:hover {
+  background: var(--surface-secondary);
+  color: var(--text-secondary);
+  transform: none;
+  box-shadow: none;
+}
+
+/*=========================================
+  INFORMACIÓN DEL INGRESO
+=========================================*/
+.checkin-info-card {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid var(--divider-color);
+  user-select: none;
+}
+
+.checkin-info-card h4 {
+  margin: 0 0 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.check-info {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: .92rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/*=========================================
+  RESPONSIVE
+=========================================*/
+
+/*=========================================
+  LAPTOPS PEQUEÑAS
+=========================================*/
+
+@media (max-width: 1200px) {
+
+  /*---------- Subtitle ----------*/
+  .catalog-subtitle {
+    padding-left: 90px;
+  }
+
+  /*---------- Página ----------*/
+  .admin-page {
+    padding: 0 25px 35px;
+  }
+
+  /*---------- Encabezado ----------*/
+  .admin-header {
+    padding: 22px 26px;
+  }
+
+  .admin-title h2 {
+    font-size: 2.1rem;
+  }
+
+  .admin-title-icon {
+    width: 66px;
+    height: 66px;
+  }
+
+  .admin-title-icon svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  /*---------- Estadísticas ----------*/
+  .admin-stats {
+    gap: 22px;
+  }
+
+  .stat-card {
+    padding: 24px;
+  }
+
+  /*---------- Buscadores ----------*/
+  .users-search-box input,
+  .reservation-search-box input {
+    font-size: .9rem !important;
+  }
+
+  /*---------- Contenido ----------*/
+  .admin-content {
+    grid-template-columns: 340px 1fr;
+    gap: 24px;
+  }
+
+  /*---------- Paneles ----------*/
+  .users-panel,
+  .admin-details,
+  .reservation-validation,
+  .reservation-card,
+  .checklist-card {
+    padding: 24px;
+  }
+
+}
+
+/*=========================================
+  TABLETS
+=========================================*/
+
+@media (max-width: 992px) {
+
+  /*---------- Navbar ----------*/
+  .navbar {
+    padding: 15px 24px;
+  }
+
+  .logo-container {
+    justify-content: center;
+  }
+
+  .header-icons {
+    justify-content: center;
+  }
+
+  /*---------- Subtitle ----------*/
+  .catalog-subtitle-bar {
+    justify-content: center;
+  }
+
+  .catalog-subtitle {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  /*---------- Página ----------*/
+  .admin-page {
+    padding: 0 20px 30px;
+  }
+
+  /*---------- Encabezado ----------*/
+  .admin-header {
+    padding: 22px;
+  }
+
+  .admin-title {
+    gap: 18px;
+  }
+
+  .admin-title h2 {
+    font-size: 2rem;
+  }
+
+  /*---------- Estadísticas ----------*/
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /*---------- Contenido ----------*/
+  .admin-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+}
+
+/*=========================================
+  MÓVILES GRANDES
+=========================================*/
+
+@media (max-width: 768px) {
+
+  /*---------- Navbar ----------*/
+  .navbar {
+    padding: 12px 18px;
+    height: auto;
+    gap: 14px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo {
+    height: 48px;
+  }
+
+  .titulo {
+    font-size: 24px;
+  }
+
+  /*---------- Página ----------*/
+  .admin-page {
+    margin: 20px auto;
+    padding: 0 20px 30px;
+  }
+
+  /*---------- Encabezado ----------*/
+  .admin-header {
+    padding: 24px;
+    text-align: center;
+  }
+
+  .admin-title {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .admin-title p {
+    max-width: 100%;
+  }
+
+  /*---------- Estadísticas ----------*/
+  .admin-stats {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  /*---------- Paneles ----------*/
+  .users-panel,
+  .admin-details,
+  .reservation-validation,
+  .reservation-card,
+  .checklist-card {
+    padding: 22px;
+  }
+
+  /*---------- Encabezados ----------*/
+  .panel-header,
+  .details-toolbar,
+  .validation-header,
+  .reservation-card-header,
+  .checklist-header {
+    margin-bottom: 24px;
+  }
+
+  /*---------- Información del usuario ----------*/
+  .details-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /*---------- Reserva ----------*/
+  .reservation-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .reservation-item.full-width {
+    grid-column: 1 / -1;
+  }
+
+  .reservation-item {
+    min-width: 0;
+  }
+
+  .reservation-item span {
+    word-break: break-word;
+  }
+
+  /*---------- Checklist ----------*/
+  .checklist-actions {
+    justify-content: center;
+  }
+
+  .checklist-card .primary-btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
+}
+
+/*=========================================
+  MÓVILES PEQUEÑOS
+=========================================*/
+
+@media (max-width: 576px) {
+
+  /*---------- Navbar ----------*/
+  .navbar {
+    padding: 12px;
+  }
+
+  .logo {
+    height: 48px;
+  }
+
+  .titulo {
+    font-size: 24px;
+  }
+
+  /*---------- Subtitle ----------*/
+  .catalog-subtitle-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .catalog-subtitle {
+    padding-left: 0;
+    text-align: center;
+    font-size: 11px;
+  }
+
+  /*---------- Página ----------*/
+  .admin-page {
+    padding: 0 15px 30px;
+  }
+
+  /*---------- Encabezado ----------*/
+  .admin-header {
+    margin: 24px 0 30px;
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .admin-title h2 {
+    font-size: 1.8rem;
+  }
+
+  .admin-title p {
+    font-size: .92rem;
+  }
+
+  .admin-title-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .admin-title-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  /*---------- Estadísticas ----------*/
+  .admin-stats {
+    gap: 16px;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .stat-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .stat-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5rem;
+  }
+
+  .stat-info span {
+    font-size: .85rem;
+  }
+
+  /*---------- Tarjetas ----------*/
+  .users-panel,
+  .admin-details,
+  .reservation-validation,
+  .reservation-card,
+  .checklist-card,
+  .empty-reservation {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  /*---------- Títulos ----------*/
+  .panel-header h3,
+  .details-toolbar h3,
+  .validation-header h3,
+  .reservation-card-header h3,
+  .checklist-header h3 {
+    font-size: 1.55rem;
+  }
+
+  /*---------- Buscadores ----------*/
+  .users-search-box,
+  .reservation-search-box {
+    height: 50px;
+    padding: 0 16px;
+  }
+
+  .users-search-box input,
+  .reservation-search-box input {
+    font-size: .9rem;
+  }
+
+  /*---------- Lista usuarios ----------*/
+  .user-card {
+    padding: 16px;
+  }
+
+  .user-avatar {
+    width: 54px;
+    height: 54px;
+  }
+
+  .user-avatar svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  /*---------- Información ----------*/
+  .details-avatar {
+    width: 70px;
+    height: 70px;
+  }
+
+  .details-avatar svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .details-info h2 {
+    font-size: 1.6rem;
+  }
+
+  .detail-box {
+    padding: 18px;
+  }
+
+  /*---------- Reserva ----------*/
+  .reservation-item {
+    padding: 16px;
+  }
+
+  .reservation-item span {
+    font-size: 1rem;
+  }
+
+  /*---------- Checklist ----------*/
+  .check-item {
+    padding: 18px;
+    gap: 16px;
+  }
+
+  .check-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .check-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .check-content h4 {
+    font-size: .95rem;
+  }
+
+  .check-content p {
+    font-size: .85rem;
+  }
+
+  /*---------- Botón ----------*/
+  .checklist-card .primary-btn {
+    width: 100%;
+  }
+
+  /*---------- Próximas llegadas ----------*/
+  .arrival-icon {
+    display: none;
+  }
+
+  .arrival-card {
+    gap: 0;
+  }
+
+  .arrival-info {
+    width: 100%;
+  }
+
+  .arrival-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .arrival-badge {
+    flex-shrink: 0;
+  }
+
+}
+
+/*=========================================
+  AJUSTE PEQUEÑO 360PX
+=========================================*/
+
+@media (max-width: 360px) {
+
+  /*---------- Encabezado ----------*/
+  .admin-title {
+    gap: 12px;
+  }
+
+  .admin-title h2 {
+    font-size: 1.6rem;
+  }
+
+  .admin-title p {
+    font-size: .88rem;
+  }
+
+  .admin-title-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .admin-title-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  /*---------- Tarjetas ----------*/
+  .users-panel,
+  .admin-details,
+  .reservation-validation,
+  .reservation-card,
+  .checklist-card {
+    padding: 16px;
+  }
+
+  /*---------- Usuarios ----------*/
+  .user-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .user-avatar {
+    width: 48px;
+    height: 48px;
+  }
+
+  .user-avatar svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .user-data h4 {
+    font-size: .92rem;
+  }
+
+  .user-data span {
+    font-size: .82rem;
+  }
+
+  /*---------- Información ----------*/
+  .details-header {
+    gap: 14px;
+  }
+
+  .details-avatar {
+    width: 62px;
+    height: 62px;
+  }
+
+  .details-avatar svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .details-info h2 {
+    font-size: 1.45rem;
+  }
+
+  .detail-box {
+    padding: 14px;
+  }
+
+  .detail-box span {
+    font-size: .92rem;
+    word-break: break-word;
+  }
+
+  /*---------- Reserva ----------*/
+  .reservation-item {
+    padding: 14px;
+  }
+
+  .reservation-item span {
+    font-size: .92rem;
+    word-break: break-word;
+  }
+
+  /*---------- Checklist ----------*/
+  .check-item {
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .check-content h4 {
+    font-size: .9rem;
+  }
+
+  .check-content p {
+    font-size: .82rem;
+  }
+
+  .check-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .check-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /*---------- Botón ----------*/
+  .checklist-card .primary-btn {
+    height: 50px;
+    font-size: .92rem;
+  }
+
+  .check-info {
+    font-size: .82rem;
+    line-height: 1.5;
+  }
+
+  /*---------- Próximas llegadas ----------*/
+  .arrival-info h4 {
+    font-size: .98rem;
+    line-height: 1.3;
+  }
+
+  .arrival-info span {
+    font-size: .82rem;
+    line-height: 1.45;
+  }
+
+  .arrival-note {
+    padding: 12px;
+    font-size: .82rem;
+  }
+
+  .arrival-action {
+    font-size: .82rem;
+  }
+
+  .arrival-badge {
+    padding: 4px 10px;
+    font-size: .68rem;
+  }
+
+}

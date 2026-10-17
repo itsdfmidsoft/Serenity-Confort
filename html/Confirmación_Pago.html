@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Confirmación de Pago | Serenity Confort </title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link type="text/css" rel="stylesheet" href="/materialize/css/materialize.min.css" media="screen,projection" />
+
+    <link rel="stylesheet" href="/materialize/css/Theme.css">
+    <link rel="stylesheet" href="/materialize/css/Confirmación_Pago.css">
+
+    <link rel="alternate" href="http://127.0.0.1:3000/materialize/html/Confirmaci%C3%B3n_Pago.html" hreflang="es-ES">
+    <link rel="canonical" href="http://127.0.0.1:3000/materialize/html/Confirmaci%C3%B3n_Pago.html">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6a6af0">
+    <meta name="description" content="">
+
+    <link rel="icon" type="img/png" sizes="128x128" href="/materialize/img/Logo SC 512.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-container">
+
+            <img src="/materialize/img/Logo SC 512.png" class="logo" id="Icono_SC" title="Serenity Confort"
+                alt="Logo de Serenity Confort">
+
+            <h1 class="titulo">
+
+                <span class="serenity"> Serenity </span>
+                <span class="confort"> Confort </span>
+            </h1>
+
+        </div>
+
+        <!-- Menú de usuario -->
+
+        <div class="header-icons">
+
+            <!-- Inicio -->
+            <a href="SerenityPlaces.html" class="icon-btn active">
+                <i data-lucide="home"></i>
+            </a>
+
+            <!-- Notificaciones -->
+            <div class="notifications-menu">
+
+                <button class="icon-btn notification-btn" id="btnNotifications">
+
+                    <i data-lucide="bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="notifications-dropdown">
+
+                    <h4> Notificaciones </h4>
+
+                    <div class="dropdown-divider"></div>
+
+                    <div class="empty-notifications">
+
+                        <i data-lucide="bell-off"></i>
+
+                        <p> No tienes notificaciones. </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Perfil -->
+            <div class="profile-menu">
+
+                <button class="profile-btn" id="btnProfile">
+
+                    <div class="profile-avatar" id="profileAvatar"></div>
+
+                    <i data-lucide="chevron-down"></i>
+
+                </button>
+
+                <div class="profile-dropdown">
+
+                    <div class="dropdown-header">
+
+                        <div class="profile-avatar large" id="profileAvatarLarge"></div>
+
+                        <div>
+
+                            <h4 id="profileName"></h4>
+
+                            <span id="profileRole"></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="dropdown-divider"></div>
+
+                    <a href="Perfil.html">
+
+                        <i data-lucide="user-round"></i>
+
+                        Mi perfil
+
+                    </a>
+
+                    <a href="Mis_reservas.html">
+
+                        <i data-lucide="calendar-range"></i>
+
+                        Mis reservas
+
+                    </a>
+
+                    <a href="Menú_Admin.html" id="adminPanel">
+
+                        <i data-lucide="layout-dashboard"></i>
+
+                        Panel Administrador
+
+                    </a>
+
+                    <a href="Menú_Dev.html" id="developerPanel">
+
+                        <i data-lucide="shield-user"></i>
+
+                        Panel Desarrollador
+
+                    </a>
+
+                    <a href="#" id="logoutBtn" class="logout">
+
+                        <i data-lucide="log-out"></i>
+
+                        Cerrar sesión
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!--Configuración-->
+            <div class="settings-menu">
+
+                <button class="icon-btn" id="btnSettings">
+
+                    <i data-lucide="settings"></i>
+
+                </button>
+
+                <div class="settings-dropdown">
+
+                    <!-- Vista Principal -->
+                    <div class="settings-view active" id="settings-main">
+
+                        <h4> Configuración </h4>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button data-target="settings-theme">
+
+                            <i data-lucide="moon"></i>
+
+                            Tema
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-appearance">
+
+                            <i data-lucide="palette"></i>
+
+                            Apariencia
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-language">
+
+                            <i data-lucide="languages"></i>
+
+                            Idioma
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-accessibility">
+
+                            <i data-lucide="accessibility"></i>
+
+                            Accesibilidad
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-about">
+
+                            <i data-lucide="circle-help"></i>
+
+                            Acerca de
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- Vista Tema -->
+                    <div class="settings-view" id="settings-theme">
+
+                        <button class="back-btn" data-back>
+
+                            <i data-lucide="arrow-left"></i>
+
+                            Tema
+
+                        </button>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button class="settings-option active-theme" data-theme="light">
+
+                            <div class="option-left">
+
+                                <i data-lucide="sun"></i>
+
+                                <span> Claro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="dark">
+
+                            <div class="option-left">
+
+                                <i data-lucide="moon-star"></i>
+
+                                <span> Oscuro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="auto">
+
+                            <div class="option-left">
+
+                                <i data-lucide="monitor"></i>
+
+                                <span> Automático </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- =========================================================
+                    FUNCIONALIDADES PENDIENTES
+
+                    Estas opciones forman parte de la configuración prevista
+                    para Serenity Confort, pero no fueron implementadas en
+                    esta versión debido al alcance del proyecto y al tiempo
+                    disponible.
+
+                    Se implementarán en futuras versiones.
+
+                    Funciones pendientes:
+                    - Idioma
+                    - Accesibilidad
+                    - Apariencia
+                    - Seguridad
+                    - Acerca de
+
+                    <div class="settings-view" id="settings-appearance"></div>
+                    <div class="settings-view" id="settings-language"></div>
+                    <div class="settings-view" id="settings-accessibility"></div>
+                    <div class="settings-view" id="settings-about"></div>
+
+                    ========================================================= -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="catalog-subtitle-bar">
+
+        <p class="catalog-subtitle"> Enhorabuena, has completado el pago </p>
+
+    </div>
+
+    <main class="confirmation-page">
+
+        <!-- Encabezado -->
+        <section class="confirmation-header">
+
+            <div class="confirmation-title">
+
+                <div class="success-icon">
+
+                    <i data-lucide="circle-check-big"></i>
+
+                </div>
+
+                <div class="confirmation-text">
+
+                    <h2> Pago Confirmado </h2>
+
+                    <p>
+                        Tu pago ha sido procesado correctamente. Aquí encontrarás los detalles asociados a tu estancia.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contenido principal -->
+        <section class="confirmation-layout">
+
+            <section class="confirmation-content">
+
+                <!-- Información principal -->
+                <section class="confirmation-card">
+
+                    <div class="confirmation-badge">
+
+                        <i data-lucide="clipboard-check"></i>
+
+                        <span> Detalle de la reserva </span>
+
+                    </div>
+
+                    <div class="confirmation-date">
+
+                        <span class="confirmation-date-label">
+
+                            <p id="confirmationStatus" class="confirmation-status"> Reserva confirmada </p>
+
+                        </span>
+
+                    </div>
+
+                    <h3 id="confirmationApartmentTitle"> Harmony Suite </h3>
+
+                    <p class="property-type" id="confirmationApartmentType"> Suite Premium · Bogotá D.C. </p>
+
+                    <div class="confirmation-details">
+
+                        <div class="detail-item">
+
+                            <div class="detail-label">
+
+                                <div class="detail-icon">
+
+                                    <i data-lucide="calendar-days"></i>
+
+                                </div>
+
+                                <span> Reserva </span>
+
+                            </div>
+
+                            <strong id="confirmationDates"></strong>
+
+                        </div>
+
+                        <div class="detail-item">
+
+                            <div class="detail-label">
+
+                                <div class="detail-icon">
+
+                                    <i data-lucide="users"></i>
+
+                                </div>
+
+                                <span> Huéspedes </span>
+
+                            </div>
+
+                            <strong id="confirmationGuests"></strong>
+
+                        </div>
+
+                        <div class="detail-item">
+
+                            <div class="detail-label">
+
+                                <div class="detail-icon">
+
+                                    <i data-lucide="wallet"></i>
+
+                                </div>
+
+                                <span> Pago realizado </span>
+
+                            </div>
+
+                            <strong id="confirmationPaymentMethod"></strong>
+
+                        </div>
+
+                        <div class="detail-item">
+
+                            <div class="detail-label">
+
+                                <div class="detail-icon">
+
+                                    <i data-lucide="clipboard-list"></i>
+
+                                </div>
+
+                                <span> Identificador de reserva </span>
+
+                            </div>
+
+                            <strong id="confirmationReservationId"></strong>
+
+                        </div>
+
+                        <div class="detail-item">
+
+                            <div class="detail-label">
+
+                                <div class="detail-icon">
+
+                                    <i data-lucide="shield-check"></i>
+
+                                </div>
+
+                                <span> Código de reserva </span>
+
+                            </div>
+
+                            <strong id="confirmationReservationCode"></strong>
+
+                        </div>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="confirmation-total">
+
+                        <span> Total Pagado </span>
+
+                        <strong id="confirmationTotal"> $000.000 </strong>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- Próximos pasos -->
+            <section class="confirmation-next">
+
+                <div class="next-badge">
+
+                    <i data-lucide="sparkles"></i>
+
+                    <span> Próximos pasos </span>
+
+                </div>
+
+                <h3> Todo está listo </h3>
+
+                <p class="next-description">
+                    Hemos enviado la confirmación de tu reserva. Antes de tu llegada,
+                    ten presente la siguiente información.
+                </p>
+
+                <div class="next-steps">
+
+                    <div class="next-step">
+
+                        <div class="step-icon">
+
+                            <i data-lucide="shield-check"></i>
+
+                        </div>
+
+                        <div class="step-content">
+
+                            <h4> Código de reserva </h4>
+
+                            <p>
+                                Conserva tu código de reserva para facilitar la consulta y gestión de tu reserva.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="next-step">
+
+                        <div class="step-icon">
+
+                            <i data-lucide="clipboard-list"></i>
+
+                        </div>
+
+                        <div class="step-content">
+
+                            <h4> Consulta tu reserva </h4>
+
+                            <p> Accede a la información de tu reserva siempre que la necesites desde la sección Mis
+                                reservas. </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="next-step">
+
+                        <div class="step-icon">
+
+                            <i data-lucide="calendar-days"></i>
+
+                        </div>
+
+                        <div class="step-content">
+
+                            <h4> Reserva registrada </h4>
+
+                            <p> Tu reserva ha sido registrada correctamente con las fechas y datos seleccionados. </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="next-step">
+
+                        <div class="step-icon">
+
+                            <i data-lucide="map-pinned"></i>
+
+                        </div>
+
+                        <div class="step-content">
+
+                            <h4> Información del alojamiento </h4>
+
+                            <p> Consulta la dirección, recomendaciones y datos para el check-in. </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <div class="confirmation-actions">
+
+                <a id="btnExplore" href="SerenityPlaces.html" class="confirmation-btn">
+
+                    <i data-lucide="building-2"></i>
+
+                    Volver al menú
+
+                </a>
+
+                <a id="btnReservations" href="Mis_reservas.html" class="confirmation-btn">
+
+                    <i data-lucide="clipboard-list"></i>
+
+                    Ir a mis reservas
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--=========================================
+        FOOTER
+    =========================================-->
+
+    <footer class="footer">
+        <p> © 2026 Serenity Confort </p>
+    </footer>
+
+    <!--=========================================
+        SCRIPTS
+    =========================================-->
+
+    <script src="/materialize/js/materialize.min.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="/materialize/js/roles.js"></script>
+    <script src="/materialize/js/theme.js"></script>
+    <script src="/materialize/js/navbar.js"></script>
+
+    <script src="/materialize/js/auth.js"></script>
+    <script src="/materialize/js/confirmacion_pago.js"></script>
+
+    <script>
+        lucide.createIcons(); 
+    </script>
+
+
+</body>
+
+</html>

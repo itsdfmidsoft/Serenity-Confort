@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Serenity Places | Serenity Confort </title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link type="text/css" rel="stylesheet" href="/materialize/css/materialize.min.css" media="screen,projection" />
+
+    <link rel="stylesheet" href="/materialize/css/Theme.css">
+    <link rel="stylesheet" href="/materialize/css/SerenityPlaces.css">
+
+    <link rel="alternate" href="http://127.0.0.1:3000/materialize/html/SerenityPlaces.html" hreflang="es-ES">
+    <link rel="canonical" href="http://127.0.0.1:3000/materialize/html/SerenityPlaces.html">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6a6af0">
+    <meta name="description" content="Explora apartamentos modernos y experiencias únicas con Serenity Confort.">
+
+    <link rel="icon" type="image/png" sizes="128x128" href="/materialize/img/Logo SC 512.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!--=========================================
+        HEADER
+    =========================================-->
+
+    <header class="navbar">
+
+        <div class="logo-container">
+
+            <!-- Logo -->
+
+            <img src="/materialize/img/Logo SC 512.png" class="logo" id="Icono_SC" title="Serenity Confort"
+                alt="Logo de Serenity Confort">
+
+            <h1 class="titulo">
+
+                <span class="serenity"> Serenity </span>
+
+                <span class="confort"> Confort </span>
+
+            </h1>
+
+        </div>
+
+        <!-- Menú de usuario -->
+
+        <div class="header-icons">
+
+            <!-- Inicio -->
+            <a href="SerenityPlaces.html" class="icon-btn active">
+                <i data-lucide="home"></i>
+            </a>
+
+            <!-- Notificaciones -->
+            <div class="notifications-menu">
+
+                <button class="icon-btn notification-btn" id="btnNotifications">
+
+                    <i data-lucide="bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="notifications-dropdown">
+
+                    <h4> Notificaciones </h4>
+
+                    <div class="dropdown-divider"></div>
+
+                    <div class="empty-notifications">
+
+                        <i data-lucide="bell-off"></i>
+
+                        <p> No tienes notificaciones. </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Perfil -->
+            <div class="profile-menu">
+
+                <button class="profile-btn" id="btnProfile">
+
+                    <div class="profile-avatar" id="profileAvatar"></div>
+
+                    <i data-lucide="chevron-down"></i>
+
+                </button>
+
+                <div class="profile-dropdown">
+
+                    <div class="dropdown-header">
+
+                        <div class="profile-avatar large" id="profileAvatarLarge"></div>
+
+                        <div>
+
+                            <h4 id="profileName"></h4>
+
+                            <span id="profileRole"></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="dropdown-divider"></div>
+
+                    <a href="Perfil.html">
+
+                        <i data-lucide="user-round"></i>
+
+                        Mi perfil
+
+                    </a>
+
+                    <a href="Mis_reservas.html">
+
+                        <i data-lucide="calendar-range"></i>
+
+                        Mis reservas
+
+                    </a>
+
+                    <a href="Menú_Admin.html" id="adminPanel">
+
+                        <i data-lucide="layout-dashboard"></i>
+
+                        Panel Administrador
+
+                    </a>
+
+                    <a href="Menú_Dev.html" id="developerPanel">
+
+                        <i data-lucide="shield-user"></i>
+
+                        Panel Desarrollador
+
+                    </a>
+
+                    <a href="#" id="logoutBtn" class="logout">
+
+                        <i data-lucide="log-out"></i>
+
+                        Cerrar sesión
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!--Configuración-->
+            <div class="settings-menu">
+
+                <button class="icon-btn" id="btnSettings">
+
+                    <i data-lucide="settings"></i>
+
+                </button>
+
+                <div class="settings-dropdown">
+
+                    <!-- Vista Principal -->
+                    <div class="settings-view active" id="settings-main">
+
+                        <h4> Configuración </h4>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button data-target="settings-theme">
+
+                            <i data-lucide="moon"></i>
+
+                            Tema
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-appearance">
+
+                            <i data-lucide="palette"></i>
+
+                            Apariencia
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-language">
+
+                            <i data-lucide="languages"></i>
+
+                            Idioma
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-accessibility">
+
+                            <i data-lucide="accessibility"></i>
+
+                            Accesibilidad
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-about">
+
+                            <i data-lucide="circle-help"></i>
+
+                            Acerca de
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- Vista Tema -->
+                    <div class="settings-view" id="settings-theme">
+
+                        <button class="back-btn" data-back>
+
+                            <i data-lucide="arrow-left"></i>
+
+                            Tema
+
+                        </button>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button class="settings-option active-theme" data-theme="light">
+
+                            <div class="option-left">
+
+                                <i data-lucide="sun"></i>
+
+                                <span> Claro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="dark">
+
+                            <div class="option-left">
+
+                                <i data-lucide="moon-star"></i>
+
+                                <span> Oscuro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="auto">
+
+                            <div class="option-left">
+
+                                <i data-lucide="monitor"></i>
+
+                                <span> Automático </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- =========================================================
+                        FUNCIONALIDADES PENDIENTES
+
+                        Estas opciones forman parte de la configuración prevista
+                        para Serenity Confort, pero no fueron implementadas en
+                        esta versión debido al alcance del proyecto y al tiempo
+                        disponible.
+
+                        Se implementarán en futuras versiones.
+
+                        Funciones pendientes:
+                        - Idioma
+                        - Accesibilidad
+                        - Apariencia
+                        - Seguridad
+                        - Acerca de
+
+                        <div class="settings-view" id="settings-appearance"></div>
+                        <div class="settings-view" id="settings-language"></div>
+                        <div class="settings-view" id="settings-accessibility"></div>
+                        <div class="settings-view" id="settings-about"></div>
+
+                        ========================================================= -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!--=========================================
+        SUBTITLE NAVBAR - CATÁLOGO
+    =========================================-->
+
+    <div class="catalog-subtitle-bar">
+
+        <p class="catalog-subtitle">
+
+            <i data-lucide="sparkles"></i>
+
+            Descubre nuestros apartamentos disponibles
+
+        </p>
+
+        <!-- Filtros -->
+        <div class="catalog-filters">
+
+            <select id="filterType" class="filter-type">
+
+                <option value="all"> Tipo </option>
+
+                <option value="Apartamento"> Apartamento </option>
+
+            </select>
+
+            <select id="filterCity" class="filter-city">
+
+                <option value="all"> Ubicación </option>
+
+                <option value="Bogotá"> Bogotá </option>
+
+            </select>
+
+            <select id="filterPrice" class="filter-price">
+
+                <option value="all"> Precio </option>
+
+                <option value="300000"> Hasta $300.000 </option>
+
+                <option value="350000"> Hasta $350.000 </option>
+
+            </select>
+
+            <button class="filter-btn" id="applyFilters">
+
+                <i data-lucide="filter"></i>
+
+                Filtrar
+
+            </button>
+
+
+            <button class="filter-btn clear" id="clearFilters">
+
+                <i data-lucide="rotate-ccw"></i>
+
+                Limpiar
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!--=========================================
+        CONTENIDO PRINCIPAL
+    =========================================-->
+
+    <main class="catalog-layout" id="catalogLayout">
+
+        <!-- CONTENIDO -->
+        <section class="catalog-section">
+
+            <!-- EMPRESAS -->
+            <article class="company-card">
+
+                <div class="company-header">
+
+                    <h3 class="company-title"> Living Season </h3>
+
+                    <p class="company-location"> Bogotá, Colombia </p>
+
+                </div>
+
+                <!--=========================================
+                    APARTAMENTOS (GENERADOS POR JAVASCRIPT)
+                =========================================-->
+
+                <div class="apartments-grid" id="apartmentsGrid">
+
+                </div>
+
+            </article>
+
+            <!--=========================================
+            EMPRESAS ADICIONALES (FUTURA IMPLEMENTACIÓN)
+
+            Aquí podrán agregarse nuevas empresas
+            administradoras de apartamentos junto con
+            sus respectivos inmuebles disponibles.
+            =========================================-->
+
+            <!--
+                <article class="company-card">
+
+                    <div class="company-header">
+
+                        <h3 class="company-title">Nombre Empresa</h3>
+
+                        <p class="company-location">Ciudad, País</p>
+
+                    </div>
+
+                    <div class="apartments-grid">
+
+                        =========================================
+                            NUEVOS APARTAMENTOS
+                        =========================================
+
+                    </div>
+
+                </article>-->
+
+        </section>
+
+        <!--
+            ==========================================
+                SETTINGS SIDEBAR (PANEL ANTIGUO)
+                NO SE UTILIZARA, SE IMPLEMENTARA DE UNA MEJOR MANERA.
+            ==========================================
+
+            <aside class="settings-sidebar">
+
+                <div class="settings-panel"> 
+                    <h3 class="panel-title"> Configuración </h3>
+                        <div class="settings-divider"> </div>
+
+                        <div class="setting-group">
+
+                            <label class="setting-label"> Tema </label>
+
+                                <select class="setting-select">
+
+                                    <option> Claro </option>
+
+                                    <option> Oscuro </option>
+
+                                    <option> Predeterminado </option>
+
+                                </select>
+
+                        </div>
+
+                        <div class="setting-group">
+
+                            <label class="setting-label"> Idioma </label>
+
+                                <select class="setting-select">
+
+                                    <option> Español </option>
+
+                                    <option> English </option>
+
+                                </select>
+
+                        </div>
+
+                        <div class="setting-group">
+
+                            <label class="setting-label"> Notificaciones </label>
+
+                                <label class="switch">
+
+                                    <input type="checkbox">
+
+                                    <span class="slider"> </span> 
+                                
+                                </label>
+
+                        </div>
+
+                        <div class="setting-group">
+
+                            <label class="setting-label"> Accesibilidad </label>
+
+                                <select class="setting-select">
+
+                                    <option> Normal </option>
+
+                                    <option> Texto Grande </option>
+
+                                    <option> Alto Contraste </option>
+
+                                </select>
+                
+                        </div>
+            
+                        <button class="save-settings-btn"> Guardar Cambios </button>
+
+                </div>
+
+            </aside> -->
+
+    </main>
+
+    <!--=========================================
+        FOOTER
+    =========================================-->
+
+    <footer class="footer">
+        <p> © 2026 Serenity Confort </p>
+    </footer>
+
+    <!--=========================================
+        SCRIPTS
+    =========================================-->
+
+    <script src="/materialize/js/materialize.min.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="/materialize/js/roles.js"></script>
+    <script src="/materialize/js/theme.js"></script>
+    <script src="/materialize/js/navbar.js"></script>
+    <script src="/materialize/js/apartments.js"></script>
+    <script src="/materialize/js/seedUsers.js"></script>
+    <script src="/materialize/js/auth.js"></script>
+    <script src="/materialize/js/serenityplaces.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

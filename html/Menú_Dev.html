@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Menú Desarrollador | Serenity Confort </title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link type="text/css" rel="stylesheet" href="/materialize/css/materialize.min.css" media="screen,projection" />
+
+    <link rel="stylesheet" href="/materialize/css/Theme.css">
+    <link rel="stylesheet" href="/materialize/css/Menú_Dev.css">
+
+    <link rel="alternate" href="http://127.0.0.1:3000/materialize/html/Men%C3%BA_Dev.html" hreflang="es-ES">
+    <link rel="canonical" href="http://127.0.0.1:3000/materialize/html/Men%C3%BA_Dev.html">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6a6af0">
+    <meta name="description" content="">
+
+    <link rel="icon" type="img/png" sizes="128x128" href="/materialize/img/Logo SC 512.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-container">
+
+            <img src="/materialize/img/Logo SC 512.png" class="logo" id="Icono_SC" title="Serenity Confort"
+                alt="Logo de Serenity Confort">
+
+            <h1 class="titulo">
+
+                <span class="serenity"> Serenity </span>
+
+                <span class="confort"> Confort </span>
+
+            </h1>
+
+        </div>
+
+        <div class="header-icons">
+
+            <!-- Inicio -->
+            <a href="SerenityPlaces.html" class="icon-btn active">
+                <i data-lucide="home"></i>
+            </a>
+
+            <!-- Notificaciones -->
+            <div class="notifications-menu">
+
+                <button class="icon-btn notification-btn" id="btnNotifications">
+
+                    <i data-lucide="bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+                <div class="notifications-dropdown">
+
+                    <h4> Notificaciones </h4>
+
+                    <div class="dropdown-divider"></div>
+
+                    <div class="empty-notifications">
+
+                        <i data-lucide="bell-off"></i>
+
+                        <p> No tienes notificaciones. </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Perfil -->
+            <div class="profile-menu">
+
+                <button class="profile-btn" id="btnProfile">
+
+                    <div class="profile-avatar" id="profileAvatar"></div>
+
+                    <i data-lucide="chevron-down"></i>
+
+                </button>
+
+                <div class="profile-dropdown">
+
+                    <div class="dropdown-header">
+
+                        <div class="profile-avatar large" id="profileAvatarLarge"></div>
+
+                        <div>
+
+                            <h4 id="profileName"></h4>
+
+                            <span id="profileRole"></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="dropdown-divider"></div>
+
+                    <a href="Perfil.html">
+
+                        <i data-lucide="user-round"></i>
+
+                        Mi perfil
+
+                    </a>
+
+                    <a href="Mis_reservas.html">
+
+                        <i data-lucide="calendar-range"></i>
+
+                        Mis reservas
+
+                    </a>
+
+                    <a href="#" id="logoutBtn" class="logout">
+
+                        <i data-lucide="log-out"></i>
+
+                        Cerrar sesión
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!--Configuración-->
+            <div class="settings-menu">
+
+                <button class="icon-btn" id="btnSettings">
+
+                    <i data-lucide="settings"></i>
+
+                </button>
+
+                <div class="settings-dropdown">
+
+                    <!-- Vista Principal -->
+                    <div class="settings-view active" id="settings-main">
+
+                        <h4> Configuración </h4>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button data-target="settings-theme">
+
+                            <i data-lucide="moon"></i>
+
+                            Tema
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-appearance">
+
+                            <i data-lucide="palette"></i>
+
+                            Apariencia
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-language">
+
+                            <i data-lucide="languages"></i>
+
+                            Idioma
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-accessibility">
+
+                            <i data-lucide="accessibility"></i>
+
+                            Accesibilidad
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                        <button data-target="settings-about">
+
+                            <i data-lucide="circle-help"></i>
+
+                            Acerca de
+
+                            <i data-lucide="chevron-right"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- Vista Tema -->
+                    <div class="settings-view" id="settings-theme">
+
+                        <button class="back-btn" data-back>
+
+                            <i data-lucide="arrow-left"></i>
+
+                            Tema
+
+                        </button>
+
+                        <div class="dropdown-divider"></div>
+
+                        <button class="settings-option active-theme" data-theme="light">
+
+                            <div class="option-left">
+
+                                <i data-lucide="sun"></i>
+
+                                <span> Claro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="dark">
+
+                            <div class="option-left">
+
+                                <i data-lucide="moon-star"></i>
+
+                                <span> Oscuro </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                        <button class="settings-option" data-theme="auto">
+
+                            <div class="option-left">
+
+                                <i data-lucide="monitor"></i>
+
+                                <span> Automático </span>
+
+                            </div>
+
+                            <i data-lucide="check"></i>
+
+                        </button>
+
+                    </div>
+
+                    <!-- =========================================================
+                    FUNCIONALIDADES PENDIENTES
+
+                    Estas opciones forman parte de la configuración prevista
+                    para Serenity Confort, pero no fueron implementadas en
+                    esta versión debido al alcance del proyecto y al tiempo
+                    disponible.
+
+                    Se implementarán en futuras versiones.
+
+                    Funciones pendientes:
+                    - Idioma
+                    - Accesibilidad
+                    - Apariencia
+                    - Seguridad
+                    - Acerca de
+
+                    <div class="settings-view" id="settings-appearance"></div>
+                    <div class="settings-view" id="settings-language"></div>
+                    <div class="settings-view" id="settings-accessibility"></div>
+                    <div class="settings-view" id="settings-about"></div>
+
+                ========================================================= -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="catalog-subtitle-bar">
+
+        <p class="catalog-subtitle"> Bienvenido Desarrollador </p>
+
+    </div>
+
+    <main class="developer-page">
+
+        <!-- Hero -->
+        <section class="developer-hero">
+
+            <div class="developer-hero-title">
+
+                <i data-lucide="monitor-cog"></i>
+
+                <h2> Panel de Desarrollador </h2>
+
+            </div>
+
+            <p>
+                Supervisa el estado de la plataforma, realiza tareas de mantenimiento
+                y administra los componentes técnicos del sistema.
+            </p>
+
+        </section>
+
+        <!-- Tarjetas de estado -->
+        <section class="developer-stats">
+
+            <!-- Estado del servidor -->
+            <article class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i data-lucide="server"></i>
+
+                </div>
+
+                <div class="stat-info">
+
+                    <h3> Servidor </h3>
+
+                    <span id="statSystemStatus"> Fuera de linea </span>
+
+                </div>
+
+            </article>
+
+            <!-- Datos locales -->
+            <article class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i data-lucide="hard-drive"></i>
+
+                </div>
+
+                <div class="stat-info">
+
+                    <h3> Datos locales </h3>
+
+                    <span id="statStorageItems"> 0 </span>
+
+                </div>
+
+            </article>
+
+            <!-- Actividad -->
+            <article class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i data-lucide="scroll-text"></i>
+
+                </div>
+
+                <div class="stat-info">
+
+                    <h3> Eventos </h3>
+
+                    <span id="statLogsCount"> 0 </span>
+
+                </div>
+
+            </article>
+
+            <!-- Respaldos -->
+            <article class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i data-lucide="database-backup"></i>
+
+                </div>
+
+                <div class="stat-info">
+
+                    <h3> Respaldos </h3>
+
+                    <span id="statBackupCount"> 0 </span>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Layout principal -->
+        <section class="developer-layout">
+
+            <!-- Panel lateral -->
+            <aside class="developer-sidebar">
+
+                <div class="sidebar-header">
+
+                    <i data-lucide="terminal"></i>
+
+                    <h3> Módulos </h3>
+
+                </div>
+
+                <button id="systemBtn" class="module-btn">
+
+                    <i data-lucide="server"></i>
+
+                    Sistema
+
+                </button>
+
+                <button id="storageBtn" class="module-btn">
+
+                    <i data-lucide="hard-drive"></i>
+
+                    Datos Locales
+
+                </button>
+
+                <button id="logsBtn" class="module-btn">
+
+                    <i data-lucide="bug"></i>
+
+                    Registros
+
+                </button>
+
+                <button id="securityBtn" class="module-btn">
+
+                    <i data-lucide="shield-check"></i>
+
+                    Seguridad
+
+                </button>
+
+                <button id="backupBtn" class="module-btn">
+
+                    <i data-lucide="hard-drive-download"></i>
+
+                    Respaldos
+
+                </button>
+
+            </aside>
+
+            <!-- Panel principal -->
+            <section class="developer-content">
+
+                <div id="developerEmpty" class="developer-empty">
+
+                    <div class="developer-empty-icon">
+
+                        <i data-lucide="terminal"></i>
+
+                    </div>
+
+                    <h3> Seleccione un módulo </h3>
+
+                    <p>
+                        Elija una opción del panel lateral para visualizar la información
+                        correspondiente del sistema Serenity Confort.
+                    </p>
+
+                </div>
+
+                <!--=========================================
+                    MÓDULO SISTEMA
+                =========================================-->
+
+                <section id="systemModule" class="developer-module">
+
+                    <!-- Estado Vacio -->
+
+                    <div id="systemEmpty" class="developer-empty">
+
+                        <div class="developer-empty-icon">
+
+                            <i data-lucide="server"></i>
+
+                        </div>
+
+                        <h3> Sistema sin iniciar </h3>
+
+                        <p>
+                            Inicie los servicios para visualizar el estado
+                            actual del servidor y de la aplicación.
+                        </p>
+
+                        <button id="startSystemBtn" class="action-btn">
+
+                            <i data-lucide="power"></i>
+
+                            Iniciar sistema
+
+                        </button>
+
+                    </div>
+
+                    <!-- Contenido -->
+
+                    <div id="systemContent">
+
+                        <div class="content-header">
+
+                            <div class="content-title">
+
+                                <i data-lucide="server"></i>
+
+                                <h3> Estado del Sistema </h3>
+
+                            </div>
+
+                            <span class="status-online">
+
+                                <i data-lucide="circle-check-big"></i>
+
+                                Modo demostración
+
+                            </span>
+
+                        </div>
+
+                        <div class="system-grid">
+
+                            <div class="system-card">
+
+                                <span> Servidor </span>
+
+                                <strong id="serverStatus"> Fuera de línea </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> API REST </span>
+
+                                <strong id="apiStatus"> Fuera de línea </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Base de Datos </span>
+
+                                <strong id="databaseStatus"> Fuera de línea </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Tiempo Activo </span>
+
+                                <strong id="uptimeStatus"> Indeterminado </strong>
+
+                            </div>
+
+                        </div>
+
+                        <div class="system-summary">
+
+                            <i data-lucide="history"></i>
+
+                            <p>
+
+                                <strong> Último reinicio: </strong>
+
+                                <span id="lastRestart"> Nunca </span>
+
+                            </p>
+
+                        </div>
+
+                        <div class="developer-actions">
+
+                            <button id="restartBtn" class="action-btn">
+
+                                <i data-lucide="refresh-cw"></i>
+
+                                Reiniciar Servicios
+
+                            </button>
+
+                            <button id="downloadLogsBtn" class="action-btn">
+
+                                <i data-lucide="download"></i>
+
+                                Descargar Registros
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!--=========================================
+                    MÓDULO DATOS LOCALES
+                =========================================-->
+
+                <section id="storageModule" class="developer-module">
+
+                    <!-- Estado Vacio -->
+
+                    <div id="storageEmpty" class="developer-empty">
+
+                        <div class="developer-empty-icon">
+
+                            <i data-lucide="hard-drive"></i>
+
+                        </div>
+
+                        <h3> No existen datos almacenados </h3>
+
+                        <p>
+                            Cuando Serenity Confort guarde información
+                            local, aparecerá disponible en este módulo.
+                        </p>
+
+                        <button id="loadStorageBtn" class="action-btn">
+
+                            <i data-lucide="hard-drive"></i>
+
+                            Cargar datos
+
+                        </button>
+
+                    </div>
+
+                    <!-- Contenido -->
+
+                    <div id="storageContent">
+
+                        <div class="content-header">
+
+                            <div class="content-title">
+
+                                <i data-lucide="hard-drive"></i>
+
+                                <h3> Datos Locales </h3>
+
+                            </div>
+
+                            <span class="status-online">
+
+                                <i data-lucide="hard-drive"></i>
+
+                                LocalStorage
+
+                            </span>
+
+                        </div>
+
+                        <div class="system-grid">
+
+                            <div class="system-card">
+
+                                <span> Total de registros </span>
+
+                                <strong id="storageItems"> 0 </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Espacio utilizado </span>
+
+                                <strong id="storageSize"> 0 KB </strong>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Lista de elementos almacenados -->
+
+                        <div class="activity-card">
+
+                            <ul id="storageList" class="activity-list">
+
+                            </ul>
+
+                        </div>
+
+                        <div class="developer-actions">
+
+                            <button id="refreshStorageBtn" class="action-btn">
+
+                                <i data-lucide="refresh-cw"></i>
+
+                                Actualizar datos
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!--=========================================
+                    MÓDULO REGISTROS
+                =========================================-->
+
+                <section id="logsModule" class="developer-module">
+
+                    <!-- Estado Vacio -->
+
+                    <div id="logsEmpty" class="developer-empty">
+
+                        <div class="developer-empty-icon">
+
+                            <i data-lucide="scroll-text"></i>
+
+                        </div>
+
+                        <h3> No existen registros </h3>
+
+                        <p>
+                            Las acciones realizadas por el desarrollador aparecerán aquí
+                            cuando el sistema genere eventos.
+                        </p>
+
+                    </div>
+
+                    <!-- Contenido -->
+
+                    <div id="logsContent">
+
+                        <div class="content-header">
+
+                            <div class="content-title">
+
+                                <i data-lucide="scroll-text"></i>
+
+                                <h3> Registros del Sistema </h3>
+
+                            </div>
+
+                            <span class="status-online">
+
+                                <i data-lucide="scroll-text"></i>
+
+                                Historial
+
+                            </span>
+
+                        </div>
+
+                        <div id="logsContainer" class="activity-card">
+
+                            <ul id="logsList" class="activity-list">
+
+                            </ul>
+
+                        </div>
+
+                        <div class="developer-actions">
+
+                            <button id="clearLogsBtn" class="action-btn">
+
+                                <i data-lucide="trash-2"></i>
+
+                                Limpiar registros
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!--=========================================
+                    MÓDULO SEGURIDAD
+                =========================================-->
+
+                <section id="securityModule" class="developer-module">
+
+                    <!-- Estado Vacio -->
+
+                    <div id="securityEmpty" class="developer-empty">
+
+                        <div class="developer-empty-icon">
+
+                            <i data-lucide="shield-check"></i>
+
+                        </div>
+
+                        <h3> No existen eventos de seguridad </h3>
+
+                        <p>
+                            Las alertas de autenticación y protección
+                            aparecerán aquí cuando existan registros.
+                        </p>
+
+                        <button id="startSecurityBtn" class="action-btn">
+
+                            <i data-lucide="shield-plus"></i>
+
+                            Registrar acceso
+
+                        </button>
+
+                    </div>
+
+                    <!-- Contenido -->
+
+                    <div id="securityContent">
+
+                        <div class="content-header">
+
+                            <div class="content-title">
+
+                                <i data-lucide="shield-check"></i>
+
+                                <h3> Seguridad </h3>
+
+                            </div>
+
+                            <span class="status-online">
+
+                                <i data-lucide="shield-check"></i>
+
+                                Protegido
+
+                            </span>
+
+                        </div>
+
+                        <div class="system-grid">
+
+                            <div class="system-card">
+
+                                <span> Último acceso </span>
+
+                                <strong id="securityDate"> Nunca </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Estado </span>
+
+                                <strong id="securityStatus"> Protegido </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Intentos fallidos </span>
+
+                                <strong id="securityAttempts"> 0 </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Autenticación </span>
+
+                                <strong id="securityAuth"> Correcta </strong>
+
+                            </div>
+
+                        </div>
+
+                        <div class="developer-actions">
+
+                            <button id="registerSecurityBtn" class="action-btn">
+
+                                <i data-lucide="shield-plus"></i>
+
+                                Registrar acceso
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!--=========================================
+                    MÓDULO RESPALDOS
+                =========================================-->
+
+                <section id="backupModule" class="developer-module">
+
+                    <!-- Estado Vacio -->
+
+                    <div id="backupEmpty" class="developer-empty">
+
+                        <div class="developer-empty-icon">
+
+                            <i data-lucide="hard-drive-download"></i>
+
+                        </div>
+
+                        <h3> No existen respaldos </h3>
+
+                        <p>
+                            Cree un respaldo para comenzar a visualizar
+                            el historial de copias de seguridad.
+                        </p>
+
+                        <button id="startBackupBtn" class="action-btn">
+
+                            <i data-lucide="database-backup"></i>
+
+                            Crear respaldo
+
+                        </button>
+
+                    </div>
+
+                    <!-- Contenido -->
+
+                    <div id="backupContent">
+
+                        <div class="content-header">
+
+                            <div class="content-title">
+
+                                <i data-lucide="database-backup"></i>
+
+                                <h3> Respaldos del sistema </h3>
+
+                            </div>
+
+                            <span class="status-online">
+
+                                <i data-lucide="database-backup"></i>
+
+                                Disponible
+
+                            </span>
+
+                        </div>
+
+                        <div class="system-grid">
+
+                            <div class="system-card">
+
+                                <span> Último respaldo </span>
+
+                                <strong id="backupDate"> Ninguno </strong>
+
+                            </div>
+
+                            <div class="system-card">
+
+                                <span> Versión </span>
+
+                                <strong id="backupVersion"> v1.0 </strong>
+
+                            </div>
+
+                        </div>
+
+                        <div class="activity-card">
+
+                            <h4> Historial de respaldos </h4>
+
+                            <ul id="backupHistoryList" class="activity-list">
+
+                                <li class="activity-empty">
+
+                                    No exiten respaldos registrados.
+
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <div class="developer-actions">
+
+                            <button id="createBackupBtn" class="action-btn">
+
+                                <i data-lucide="database-backup"></i>
+
+                                Crear nuevo respaldo
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </section>
+
+        <section class="developer-summary">
+
+            <!-- Funciones disponibles -->
+            <div class="services-card">
+
+                <div class="section-title">
+
+                    <i data-lucide="activity"></i>
+
+                    <h3> Funciones disponibles </h3>
+
+                </div>
+
+                <div class="service-item">
+
+                    <span> Reinicio de servicios </span>
+
+                    <strong class="online"> Disponible </strong>
+
+                </div>
+
+                <div class="service-item">
+
+                    <span> Gestión de respaldos </span>
+
+                    <strong class="online"> Disponible </strong>
+
+                </div>
+
+                <div class="service-item">
+
+                    <span> Consulta de registros </span>
+
+                    <strong class="online"> Disponible </strong>
+
+                </div>
+
+                <div class="service-item">
+
+                    <span> Gestión de seguridad </span>
+
+                    <strong class="online"> Disponible </strong>
+
+                </div>
+
+                <div class="service-item">
+
+                    <span> Administración de datos locales </span>
+
+                    <strong class="online"> Disponible </strong>
+
+                </div>
+
+            </div>
+
+            <!-- Información -->
+            <div class="info-card">
+
+                <div class="section-title">
+
+                    <i data-lucide="badge-info"></i>
+
+                    <h3> Información del sistema </h3>
+
+                </div>
+
+                <div class="info-item">
+
+                    <span> Versión </span>
+
+                    <strong> v1.0 </strong>
+
+                </div>
+
+                <div class="info-item">
+
+                    <span> Framework </span>
+
+                    <strong> Materialize CSS </strong>
+
+                </div>
+
+                <div class="info-item">
+
+                    <span> Lenguaje </span>
+
+                    <strong> JavaScript ES6 </strong>
+
+                </div>
+
+                <div class="info-item">
+
+                    <span> Entorno </span>
+
+                    <strong> Desarrollo </strong>
+
+                </div>
+
+                <div class="info-item">
+
+                    <span> Desarrolladores </span>
+
+                    <div class="developers-list">
+
+                        <div class="developer-person">
+
+                            <i data-lucide="badge-check"></i>
+
+                            <strong> David Castro </strong>
+
+                        </div>
+
+                        <div class="developer-person">
+
+                            <i data-lucide="badge-check"></i>
+
+                            <strong> Vilma Zapata </strong>
+
+                        </div>
+
+                        <div class="developer-person">
+
+                            <i data-lucide="badge-check"></i>
+
+                            <strong> Lucena Barbosa </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--=========================================
+        FOOTER
+    =========================================-->
+
+    <footer class="footer">
+        <p> © 2026 Serenity Confort </p>
+    </footer>
+
+    <!--=========================================
+        SCRIPTS
+    =========================================-->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="/materialize/js/roles.js"></script>
+    <script src="/materialize/js/theme.js"></script>
+    <script src="/materialize/js/navbar.js"></script>
+
+    <script src="/materialize/js/auth.js"></script>
+    <script src="/materialize/js/menu_dev.js"></script>
+
+    <script>
+        lucide.createIcons(); 
+    </script>
+
+</body>
+
+</html>

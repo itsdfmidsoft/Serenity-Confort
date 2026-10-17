@@ -1,0 +1,2439 @@
+/*==================================================
+  THEME.CSS
+  Variables globales del proyecto Serenity Confort
+
+  Contiene:
+  - Paleta de colores
+  - Variables globales
+  - Tema claro
+  - Tema oscuro
+==================================================*/
+
+/*=========================================
+  VARIABLES DEL TEMA
+=========================================*/
+
+:root {
+
+  /*=========================================
+    PALETA PRINCIPAL
+  =========================================*/
+
+  --primary: #6a6af0;
+  --primary-dark: #4b4bcb;
+
+  --success: #22c55e;
+  --success-bg: #ecfdf5;
+  --success-gradient: linear-gradient(135deg,
+      #dcfce7,
+      #bbf7d0);
+  --success-shadow: 0 10px 25px rgba(34, 197, 94, .18);
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --info: #3b82f6;
+
+  --scrollbar-thumb: #c7d2fe;
+  --scrollbar-thumb-hover: var(--primary);
+
+  --arrival-today-bg: var(--success-bg);
+  --arrival-today-color: var(--success);
+
+  --arrival-tomorrow-bg: #fff4d6;
+  --arrival-tomorrow-color: #d97706;
+
+  --arrival-future-bg: #dbeafe;
+  --arrival-future-color: #2563eb;
+
+  --interactive-card-hover: #edf2ff;
+
+  /*=========================================
+    TEXTO
+  =========================================*/
+
+  --text: #333333;
+  --text-secondary: #666666;
+
+  /*=========================================
+    SUPERFICIES
+  =========================================*/
+
+  --surface: rgba(255, 255, 255, .72);
+  --card: #ffffff;
+
+  /*=========================================
+    SUPERFICIES SECUNDARIAS
+  =========================================*/
+
+  --surface-secondary: #eef2ff;
+  --surface-hover: #e6edff;
+
+  /*=========================================
+    BORDES
+  =========================================*/
+
+  --border: rgba(0, 0, 0, .08);
+  --border-input: #e5e7eb;
+  --interactive-border-hover: #c7d2fe;
+
+  /*=========================================
+    SOMBRAS
+  =========================================*/
+
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, .08);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, .08);
+
+  /*=========================================
+    FONDO GENERAL
+  =========================================*/
+
+  --bg1: rgba(216, 242, 233, .90);
+  --bg2: rgba(219, 234, 254, .90);
+  --bg3: rgba(233, 225, 255, .90);
+
+  /*=========================================
+    NAVBAR
+  =========================================*/
+
+  --navbar-gradient:
+    linear-gradient(135deg,
+      #dbbdff 0%,
+      #c7f9e5 50%,
+      #bdbdff 100%);
+
+  --navbar-border:
+    linear-gradient(135deg,
+      #cfa7f5 0%,
+      #9fe7cb 50%,
+      #aeb7f5 100%);
+
+  --navbar-glow: 0 0 12px rgba(94, 234, 212, .35);
+
+  /*=========================================
+    BOTONES NAVBAR
+  =========================================*/
+
+  --icon-bg: rgba(255, 255, 255, .65);
+  --icon-bg-hover: rgba(255, 255, 255, .92);
+  --icon-bg-focus: rgba(255, 255, 255, .92);
+
+  --icon-color: #8b8fa4;
+  --icon-active: var(--primary);
+
+  --icon-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+  --icon-shadow-active: 0 6px 18px rgba(106, 106, 240, .25);
+  --icon-shadow-focus: 0 6px 18px rgba(99, 102, 241, .18);
+
+  /*=========================================
+    PERFIL
+  =========================================*/
+
+  --profile-bg: rgba(255, 255, 255, .55);
+  --profile-bg-hover: rgba(255, 255, 255, .75);
+
+  --profile-border: rgba(255, 255, 255, .35);
+
+  --profile-shadow-hover: 0 8px 18px rgba(0, 0, 0, .08);
+
+  --profile-icon: #5b5b7b;
+
+  /*=========================================
+    AVATAR
+  =========================================*/
+
+  --avatar-gradient:
+    linear-gradient(135deg,
+      #7285ff,
+      #5b5bcb);
+
+  --avatar-shadow: 0 6px 14px rgba(75, 75, 203, .25);
+
+  --avatar-text: #ffffff;
+
+  /*=========================================
+    DROPDOWNS
+  =========================================*/
+
+  --dropdown-bg: rgba(255, 255, 255, .92);
+
+  --dropdown-border: rgba(255, 255, 255, .45);
+
+  --dropdown-shadow: 0 15px 35px rgba(31, 41, 55, .18);
+
+  --dropdown-divider: rgba(0, 0, 0, .08);
+
+  --dropdown-link: #444;
+  --dropdown-link-hover: var(--primary-dark);
+
+  --dropdown-hover-bg: #eef4ff;
+
+  --dropdown-icon: #7C5CFF;
+  --dropdown-icon-hover: #6D46F2;
+
+  --logout: #DC2626;
+  --logout-hover: #B91C1C;
+
+  /*=========================================
+    CONFIGURACIÓN
+  =========================================*/
+
+  --settings-icon: var(--primary);
+  --settings-icon-hover: var(--primary-dark);
+
+  --settings-active-bg: rgba(106, 106, 240, .12);
+
+  --settings-check: var(--success);
+
+  /*=========================================
+    SUBTITLE BAR
+  =========================================*/
+
+  --subtitle-bg:
+    linear-gradient(rgba(255, 255, 255, .55),
+      rgba(255, 255, 255, .55));
+
+  --subtitle-border:
+    linear-gradient(135deg,
+      rgba(207, 167, 245, .58),
+      rgba(174, 183, 245, .50),
+      rgba(159, 231, 203, .55));
+
+  --subtitle-top-border: rgba(255, 255, 255, .35);
+
+  --subtitle-bottom-border: rgba(180, 190, 220, .18);
+
+  --subtitle-shadow: 0 6px 18px rgba(0, 0, 0, .04);
+
+  --subtitle-text: #596273;
+
+  /*=========================================
+    PROPERTY DETAIL / APARTMENTS
+  =========================================*/
+
+  /* Header */
+  --property-card-bg:
+    linear-gradient(rgba(255, 255, 255, .55),
+      rgba(255, 255, 255, .55));
+
+  --property-card-border:
+    linear-gradient(135deg,
+      rgba(207, 167, 245, .45),
+      rgba(174, 183, 245, .38),
+      rgba(159, 231, 203, .42));
+
+  --property-card-shadow: 0 6px 20px rgba(0, 0, 0, .04);
+
+  --property-title: var(--text);
+
+  --property-location: var(--text-secondary);
+
+  --property-title-line:
+    linear-gradient(90deg,
+      rgba(207, 167, 245, .75),
+      rgba(159, 231, 203, .65));
+
+  /* Rating */
+  --rating-bg:
+    linear-gradient(135deg,
+      #ffffff,
+      #f3f3f3);
+
+  --rating-border: #eeeeee;
+
+  --rating-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+
+  /* Cards */
+  --glass-card: rgba(255, 255, 255, .75);
+
+  /* Gallery */
+  --gallery-overlay:
+    linear-gradient(135deg,
+      rgba(0, 0, 0, .40),
+      rgba(0, 0, 0, .60));
+
+  --gallery-image-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+
+  --gallery-thumb-shadow: 0 8px 18px rgba(0, 0, 0, .06);
+
+  --gallery-overlay:
+    linear-gradient(135deg,
+      rgba(0, 0, 0, .40),
+      rgba(0, 0, 0, .60));
+
+  --gallery-overlay-hover:
+    linear-gradient(135deg,
+      rgba(0, 0, 0, .55),
+      rgba(0, 0, 0, .75));
+
+  --gallery-text: #ffffff;
+
+  /* Modal */
+  --modal-bg: rgba(0, 0, 0, .75);
+
+  --modal-card: #ffffff;
+
+  /* Map */
+  --map-bg: #e9e9e9;
+
+  /*=========================================
+    MODAL
+  =========================================*/
+
+  --modal-bg: var(--card);
+
+  --modal-text: var(--text);
+
+  --modal-overlay: rgba(0, 0, 0, .75);
+
+  --modal-shadow: 0 18px 40px rgba(0, 0, 0, .15);
+
+  /*=========================================
+    TABS
+  =========================================*/
+
+  --tab-bg: rgba(255, 255, 255, .45);
+
+  --tab-bg-hover: rgba(255, 255, 255, .55);
+
+  --tab-border: rgba(99, 102, 241, .15);
+
+  --tab-border-hover: rgba(99, 102, 241, .25);
+
+  --tab-text: #555555;
+
+  --tab-shadow: 0 2px 8px rgba(0, 0, 0, .04);
+
+  --tab-shadow-hover: 0 4px 10px rgba(0, 0, 0, .06);
+
+  --tab-content-shadow: 0 6px 18px rgba(0, 0, 0, .06);
+
+  /*=========================================
+    HERO
+  =========================================*/
+
+  --hero-accent:
+    linear-gradient(180deg,
+      #6a6af0,
+      #4b4bcb);
+
+  /*=========================================
+    ICONOS DE TARJETAS
+  =========================================*/
+
+  --card-icon-bg:
+    linear-gradient(135deg,
+      #eef2ff,
+      #dbeafe);
+
+  --card-icon-color: var(--primary-dark);
+
+  --card-title: var(--text);
+
+  --card-subtitle: var(--text-secondary);
+
+  --card-hover-shadow: 0 16px 35px rgba(0, 0, 0, .12);
+
+  --card-icon-glow: 0 3px 8px rgba(90, 90, 220, .18);
+
+  /*=========================================
+    SIDEBAR MODULES
+  =========================================*/
+
+  --module-hover-bg: var(--dropdown-hover-bg);
+
+  --module-hover-color: var(--primary-dark);
+
+  --module-hover-shadow: 0 8px 18px rgba(106, 106, 240, .15);
+
+  --module-active-bg:
+    linear-gradient(135deg,
+      #6a6af0,
+      #4b4bcb);
+
+  --module-active-color: #ffffff;
+
+  --module-active-shadow: 0 10px 22px rgba(75, 75, 203, .22);
+
+  /*=========================================
+    STATUS
+  =========================================*/
+
+  --status-bg: #e9f9ef;
+
+  --status-color: #16a34a;
+
+  --status-dot: #22c55e;
+
+  --status-pulse: rgba(34, 197, 94, .6);
+
+  --selected-bg: #f5f7ff;
+  --selected-border: #7c7cf6;
+
+  /*=========================================
+    SYSTEM CARDS
+  =========================================*/
+
+  --system-card-border: rgba(0, 0, 0, .05);
+
+  --system-card-shadow-hover: 0 12px 24px rgba(0, 0, 0, .08);
+
+  /*=========================================
+    ACTION BUTTONS
+  =========================================*/
+
+  --action-btn-bg:
+    linear-gradient(135deg,
+      #6a6af0,
+      #4b4bcb);
+
+  --action-btn-text: #ffffff;
+
+  --action-btn-shadow: 0 10px 22px rgba(75, 75, 203, .22);
+
+  --action-btn-shadow-hover: 0 14px 28px rgba(75, 75, 203, .30);
+
+  /*=========================================
+    BOTONES GLOBALES
+  =========================================*/
+  --btn-primary-gradient: linear-gradient(135deg,
+      #8b5cf6,
+      #6366f1);
+
+  --btn-primary-text: #ffffff;
+  --btn-primary-shadow: rgba(99, 102, 241, .30);
+
+  --btn-secondary-bg: #ececec;
+  --btn-secondary-bg-hover: #dddddd;
+  --btn-secondary-text: #555555;
+
+  --btn-secondary-border: rgba(99, 102, 241, .15);
+  --btn-secondary-border-hover: rgba(99, 102, 241, .35);
+  --btn-secondary-shadow: rgba(99, 102, 241, .18);
+  --btn-backdrop-blur: 12px;
+
+  /*=========================================
+    GLASSMORPHISM
+  =========================================*/
+
+  --glass-bg: rgba(255, 255, 255, .65);
+  --glass-border: rgba(255, 255, 255, .45);
+  --glass-blur: blur(14px);
+  --glass-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+  --accent-primary: #6366f1;
+
+  /*=========================================
+    GLASS BADGES
+  =========================================*/
+
+  --badge-bg: rgba(255, 255, 255, .14);
+  --badge-border: rgba(255, 255, 255, .20);
+  --badge-text: #ffffff;
+  --badge-bg-hover: rgba(255, 255, 255, .25);
+  --badge-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+
+  /*=========================================
+    CARDS
+  =========================================*/
+
+  --card-bg: rgba(255, 255, 255, .88);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+  /*=========================================
+    ICONOS DE INFORMACIÓN
+  =========================================*/
+
+  --icon-primary: #6366f1;
+
+  /*=========================================
+    SOMBRAS DE HOVER
+  =========================================*/
+
+  --shadow-hover-soft: 0 14px 32px rgba(0, 0, 0, .12);
+
+  /*=========================================
+    TEXTO SECUNDARIO INTENSO
+  =========================================*/
+
+  --text-muted-strong: #4b5563;
+
+  /*=========================================
+    ACENTOS
+  =========================================*/
+
+  --heading-accent: #4b4bcb;
+  --icon-accent: #6366f1;
+  --text-muted: #4b5563;
+
+  /*=========================================
+    EFECTOS Y SUPERFICIES
+  =========================================*/
+
+  --shadow-medium: 0 10px 30px rgba(0, 0, 0, .08);
+
+  --divider-color: rgba(99, 102, 241, .15);
+
+  --surface-highlight:
+    linear-gradient(135deg,
+      rgba(99, 102, 241, .08),
+      rgba(167, 139, 250, .05));
+
+  --border-highlight: rgba(99, 102, 241, .12);
+
+  --focus-ring: 0 0 0 5px rgba(99, 102, 241, .12);
+
+  /*=========================================
+    PROGRESS TRACK
+  =========================================*/
+
+  --progress-track: #edf1f7;
+
+  --glass-border: rgba(255, 255, 255, .45);
+
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, .65);
+
+  --glass-highlight-hover: inset 0 1px 0 rgba(255, 255, 255, .8);
+
+  /*=========================================
+    FOTO DE PERFIL
+  =========================================*/
+
+  --profile-photo-border: rgba(99, 102, 241, .45);
+
+  --profile-photo-bg:
+    radial-gradient(circle at 30% 25%,
+      rgba(255, 255, 255, .85),
+      rgba(255, 255, 255, .20) 45%,
+      transparent 70%),
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .55),
+      rgba(99, 102, 241, .42) 45%,
+      rgba(45, 212, 191, .50));
+
+  --profile-photo-icon: #6366f1;
+
+  --profile-photo-shadow:
+    0 15px 35px rgba(0, 0, 0, .08),
+    inset 0 0 30px rgba(255, 255, 255, .35);
+
+  --calendar-day-color: #333333;
+
+  /*=========================================
+    ESTADO VACÍO - PRÓXIMA RESERVA
+  =========================================*/
+
+  --summary-empty-bg: #ffffff;
+  --summary-empty-border: rgba(236, 72, 153, .08);
+
+  --summary-empty-title: #3f3f46;
+  --summary-empty-text: #71717a;
+
+  /*=========================================
+    ICONOS - RESUMEN DEL PERFIL
+  =========================================*/
+
+  --summary-email-icon-bg: #ded8ff;
+  --summary-email-icon-color: #6366f1;
+
+  --summary-member-icon-bg: #cfe2ff;
+  --summary-member-icon-color: #2563eb;
+
+  --summary-status-icon-bg: #c9f1dc;
+  --summary-status-icon-color: #16a34a;
+
+  /*=========================================
+    HISTORIAL DE RESERVAS — ENCABEZADO
+  =========================================*/
+
+  --reservations-header-bg:
+    linear-gradient(135deg,
+      rgba(255, 255, 255, .94),
+      rgba(245, 247, 255, .88));
+
+  --reservations-header-border: rgba(99, 102, 241, .10);
+
+  --reservations-header-shadow: 0 10px 30px rgba(15, 23, 42, .06);
+
+  --reservations-header-icon-bg: rgba(99, 102, 241, .12);
+
+  --reservations-header-icon: #6366f1;
+
+  --reservations-header-title: #2f2f2f;
+
+  --reservations-header-description: #6b7280;
+
+  --reservations-header-accent:
+    linear-gradient(90deg,
+      #6a6af0,
+      #a5a6fa,
+      #c7f9e5);
+
+  /*=========================================
+    HISTORIAL DE RESERVAS — ESTADÍSTICAS
+  =========================================*/
+
+  --reservation-stat-total-bg: rgba(139, 92, 246, .09);
+  --reservation-stat-total-border: rgba(139, 92, 246, .14);
+
+  --reservation-stat-upcoming-bg: rgba(37, 99, 235, .08);
+  --reservation-stat-upcoming-border: rgba(37, 99, 235, .13);
+
+  --reservation-stat-finished-bg: rgba(34, 197, 94, .08);
+  --reservation-stat-finished-border: rgba(34, 197, 94, .13);
+
+  --reservation-stat-shadow: 0 8px 22px rgba(15, 23, 42, .05);
+
+  --reservation-stat-shadow-hover: 0 12px 26px rgba(15, 23, 42, .08);
+
+  /*=========================================
+    HISTORIAL DE RESERVAS — ICONOS ESTADÍSTICAS
+  =========================================*/
+
+  --reservation-stat-total-icon-bg: rgba(139, 92, 246, .14);
+  --reservation-stat-total-icon-color: #7c3aed;
+
+  --reservation-stat-upcoming-icon-bg: rgba(37, 99, 235, .13);
+  --reservation-stat-upcoming-icon-color: #2563eb;
+
+  --reservation-stat-finished-icon-bg: rgba(34, 197, 94, .13);
+  --reservation-stat-finished-icon-color: #16a34a;
+
+  /*=========================================
+    BOTÓN DETALLES — RESERVAS
+  =========================================*/
+
+  --reservation-details-bg: rgba(99, 102, 241, .10);
+  --reservation-details-border: rgba(99, 102, 241, .14);
+  --reservation-details-text: #4b4bcb;
+
+  --reservation-details-hover-bg:
+    linear-gradient(135deg,
+      #6a6af0,
+      #4b4bcb);
+
+  --reservation-details-hover-text: #ffffff;
+
+  --reservation-details-hover-shadow: 0 8px 18px rgba(75, 75, 203, .20);
+
+  /*=========================================
+    HISTORIAL DE RESERVAS
+  =========================================*/
+
+  --reservations-history-bg: #ffffff;
+
+  --reservations-history-shadow: 0 10px 30px rgba(15, 23, 42, .05);
+
+  --reservations-history-icon-bg: rgba(99, 102, 241, .10);
+
+  --reservations-history-icon-color: #6366f1;
+
+  --reservations-history-count-bg: rgba(99, 102, 241, .09);
+
+  --reservations-history-count-border: rgba(99, 102, 241, .10);
+
+  --reservations-history-count-color: #4b4bcb;
+
+  --reservation-search-bg: rgba(248, 250, 252, .90);
+  --reservation-search-bg-focus: #ffffff;
+  --reservation-search-border: rgba(148, 163, 184, .18);
+
+  --reservation-search-icon: #8b8b99;
+  --reservation-search-placeholder: #9a9aa5;
+
+  --reservation-history-bg:
+    linear-gradient(135deg,
+      rgba(245, 243, 255, .95),
+      rgba(248, 252, 250, .95));
+
+  --reservation-history-border: rgba(174, 183, 245, .22);
+
+  --reservation-history-border-hover: rgba(174, 183, 245, .40);
+
+  --reservation-history-shadow: 0 4px 14px rgba(15, 23, 42, .035);
+
+  --reservation-history-shadow-hover: 0 8px 20px rgba(15, 23, 42, .07);
+
+  --reservation-history-title: #2f2f2f;
+
+  --reservation-history-location: #6366f1;
+
+  --reservation-history-guests: #7b7b7b;
+
+  --reservation-history-icon: #6366f1;
+
+  /*=========================================
+    ESTADO VACÍO — HISTORIAL DE RESERVAS
+  =========================================*/
+
+  --reservation-empty-bg:
+    linear-gradient(135deg,
+      rgba(245, 243, 255, .72),
+      rgba(248, 252, 250, .72));
+
+  --reservation-empty-border: rgba(174, 183, 245, .18);
+
+  --reservation-empty-shadow: 0 6px 18px rgba(15, 23, 42, .035);
+
+  --reservation-empty-icon-bg:
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .14),
+      rgba(99, 102, 241, .10));
+
+  --reservation-empty-icon: #6366f1;
+
+  --reservation-empty-title: #2f2f2f;
+
+  --reservation-empty-text: #73738a;
+
+  /*=========================================
+    PAGINACIÓN — HISTORIAL DE RESERVAS
+  =========================================*/
+
+  --reservation-pagination-bg: #ffffff;
+  --reservation-pagination-border: rgba(148, 163, 184, .18);
+  --reservation-pagination-text: #6b7280;
+
+  --reservation-pagination-hover-bg: rgba(99, 102, 241, .07);
+  --reservation-pagination-hover-border: rgba(99, 102, 241, .18);
+  --reservation-pagination-hover-text: #4b4bcb;
+
+  --reservation-pagination-active-bg: #6366f1;
+  --reservation-pagination-active-border: #6366f1;
+  --reservation-pagination-active-text: #ffffff;
+
+  --reservation-pagination-active-shadow: 0 5px 12px rgba(99, 102, 241, .20);
+
+  /*=========================================
+    BANNER — PRÓXIMA AVENTURA
+  =========================================*/
+
+  --reservation-promo-bg:
+    linear-gradient(135deg,
+      rgba(207, 167, 245, .20) 0%,
+      rgba(159, 231, 203, .20) 50%,
+      rgba(174, 183, 245, .20) 100%);
+
+  --reservation-promo-border: rgba(174, 183, 245, .35);
+
+  --reservation-promo-shadow: 0 10px 28px rgba(15, 23, 42, .05);
+
+  --reservation-promo-icon-bg: rgba(255, 255, 255, .78);
+  --reservation-promo-icon-border: rgba(255, 255, 255, .85);
+  --reservation-promo-icon-color: #6366f1;
+
+  --reservation-promo-icon-shadow: 0 6px 16px rgba(99, 102, 241, .08);
+
+  --reservation-promo-title: #2f2f2f;
+  --reservation-promo-text: #6b7280;
+
+  --reservation-promo-button-bg:
+    linear-gradient(135deg,
+      #6a6af0,
+      #7c5ce8);
+
+  --reservation-promo-button-text: #ffffff;
+
+  --reservation-promo-button-shadow: 0 7px 16px rgba(99, 102, 241, .20);
+
+  --reservation-promo-button-shadow-hover: 0 10px 22px rgba(99, 102, 241, .28);
+
+  /*=========================================
+    MODAL — DETALLES DE LA RESERVA
+  =========================================*/
+
+  --reservation-modal-overlay: rgba(15, 23, 42, .45);
+
+  --reservation-modal-bg: rgba(255, 255, 255, .98);
+
+  --reservation-modal-shadow:
+    0 24px 60px rgba(15, 23, 42, .18),
+    0 8px 24px rgba(106, 106, 240, .06);
+
+  --reservation-modal-icon-bg:
+    linear-gradient(135deg,
+      rgba(207, 167, 245, .20),
+      rgba(174, 183, 245, .16));
+
+  --reservation-modal-icon-border: rgba(106, 106, 240, .08);
+
+  --reservation-modal-icon-color: #6366f1;
+
+  --reservation-modal-label: #8b8b99;
+
+  --reservation-modal-title: #2f2f2f;
+
+  --reservation-modal-close-bg: #f8fafc;
+  --reservation-modal-close-border: rgba(148, 163, 184, .12);
+  --reservation-modal-close-color: #7b8190;
+
+  --reservation-modal-close-hover-bg: rgba(99, 102, 241, .08);
+  --reservation-modal-close-hover-border: rgba(99, 102, 241, .16);
+  --reservation-modal-close-hover-color: #4b4bcb;
+
+  --reservation-modal-property-bg:
+    linear-gradient(135deg,
+      rgba(248, 250, 252, .95),
+      rgba(245, 247, 255, .92));
+
+  --reservation-modal-property-border: rgba(148, 163, 184, .12);
+
+  --reservation-modal-property-type: #4b4bcb;
+  --reservation-modal-property-location: #6b7280;
+
+  /*=========================================
+    MODAL — DETALLES INTERNOS
+  =========================================*/
+
+  --reservation-modal-detail-bg: #ffffff;
+  --reservation-modal-detail-border: rgba(148, 163, 184, .12);
+
+  --reservation-modal-detail-shadow: 0 4px 12px rgba(15, 23, 42, .025);
+
+  --reservation-modal-detail-hover-border: rgba(99, 102, 241, .14);
+
+  --reservation-modal-detail-hover-shadow: 0 7px 16px rgba(15, 23, 42, .05);
+
+  --reservation-modal-detail-icon-bg:
+    linear-gradient(135deg,
+      rgba(207, 167, 245, .16),
+      rgba(174, 183, 245, .13));
+
+  --reservation-modal-detail-icon-color: #6366f1;
+
+  --reservation-modal-detail-label: #8b8b99;
+  --reservation-modal-detail-value: #35355d;
+
+  /*=========================================
+    IDENTIFICADORES
+  =========================================*/
+
+  --reservation-modal-identifier-bg:
+    linear-gradient(135deg,
+      rgba(250, 247, 242, .72),
+      rgba(248, 250, 252, .72));
+
+  --reservation-modal-identifier-border: rgba(180, 160, 140, .13);
+
+  --reservation-modal-identifier-label: #8b8b99;
+  --reservation-modal-identifier-value: #35355d;
+
+  /*=========================================
+    TOTAL PAGADO
+  =========================================*/
+
+  --reservation-modal-total-bg:
+    linear-gradient(135deg,
+      rgba(207, 167, 245, .12),
+      rgba(159, 231, 203, .10),
+      rgba(174, 183, 245, .12));
+
+  --reservation-modal-total-border: rgba(106, 106, 240, .12);
+
+  --reservation-modal-total-shadow: 0 6px 18px rgba(99, 102, 241, .05);
+
+  --reservation-modal-total-label: #6b7280;
+  --reservation-modal-total-value: #4b4bcb;
+
+}
+
+/*=========================================
+  VARIABLES DEL TEMA OSCURO
+=========================================*/
+
+body.dark-theme {
+
+  /*=========================================
+    PALETA PRINCIPAL
+  =========================================*/
+
+  --primary: #8f97ff;
+  --primary-dark: #6f78ff;
+
+  --success: #4ade80;
+  --success-bg: rgba(34, 197, 94, .16);
+  --success-gradient: linear-gradient(135deg,
+      rgba(34, 197, 94, .22),
+      rgba(74, 222, 128, .32));
+  --success-shadow: 0 10px 25px rgba(34, 197, 94, .35);
+  --warning: #fbbf24;
+  --danger: #fb7185;
+  --info: #60a5fa;
+
+  --scrollbar-thumb: #59638e;
+  --scrollbar-thumb-hover: var(--primary);
+
+  --arrival-today-bg: rgba(34, 197, 94, .18);
+  --arrival-today-color: #7ef0a5;
+
+  --arrival-tomorrow-bg: rgba(245, 158, 11, .18);
+  --arrival-tomorrow-color: #fbbf24;
+
+  --arrival-future-bg: rgba(59, 130, 246, .18);
+  --arrival-future-color: #93c5fd;
+
+  --interactive-card-hover: #36405a;
+
+  /*=========================================
+    TEXTO
+  =========================================*/
+
+  --text: #eef2ff;
+  --text-secondary: #c9d0e4;
+
+  /*=========================================
+    SUPERFICIES
+  =========================================*/
+
+  --surface: rgba(48, 55, 78, .75);
+
+  --card: rgba(55, 61, 86, .82);
+
+  /*=========================================
+    SUPERFICIES SECUNDARIAS
+  =========================================*/
+
+  --surface-secondary: #273449;
+
+  --surface-hover: #334155;
+
+  /*=========================================
+    BORDES
+  =========================================*/
+
+  --border: rgba(255, 255, 255, .08);
+
+  --border-input: #475569;
+  --interactive-border-hover: #8794e8;
+
+  /*=========================================
+    SOMBRAS
+  =========================================*/
+
+  --shadow-soft: 0 8px 22px rgba(0, 0, 0, .28);
+
+  --shadow-card: 0 15px 40px rgba(0, 0, 0, .35);
+
+  /*=========================================
+    FONDO GENERAL
+  =========================================*/
+
+  --bg1: #151A28;
+  --bg2: #1B2233;
+  --bg3: #232B40;
+
+  /*=========================================
+    NAVBAR
+  =========================================*/
+
+  --navbar-gradient:
+    linear-gradient(135deg,
+      #383861,
+      #33415c,
+      #2e5b63);
+
+  --navbar-border:
+    linear-gradient(135deg,
+      #7a7dff,
+      #59d8c0,
+      #7c89ff);
+
+  --navbar-glow: 0 0 18px rgba(124, 137, 255, .35);
+
+  /*=========================================
+    BOTONES NAVBAR
+  =========================================*/
+
+  --icon-bg: rgba(255, 255, 255, .08);
+  --icon-bg-hover: rgba(255, 255, 255, .14);
+  --icon-bg-focus: rgba(255, 255, 255, .18);
+
+  --icon-color: #c7cede;
+  --icon-active: #8f97ff;
+
+  --icon-shadow: 0 5px 18px rgba(0, 0, 0, .35);
+
+  --icon-shadow-active: 0 8px 22px rgba(111, 120, 255, .25);
+
+  --icon-shadow-focus: 0 8px 22px rgba(111, 120, 255, .28);
+
+  /*=========================================
+    PERFIL
+  =========================================*/
+
+  --profile-bg: rgba(255, 255, 255, .08);
+
+  --profile-bg-hover: rgba(255, 255, 255, .14);
+
+  --profile-border: rgba(255, 255, 255, .08);
+
+  --profile-shadow-hover: 0 8px 22px rgba(0, 0, 0, .35);
+
+  --profile-icon: #d3d9ec;
+
+  /*=========================================
+    AVATAR
+  =========================================*/
+
+  --avatar-gradient:
+    linear-gradient(135deg,
+      #8f97ff,
+      #6f78ff);
+
+  --avatar-shadow: 0 8px 18px rgba(111, 120, 255, .35);
+
+  --avatar-text: #ffffff;
+
+  /*=========================================
+    DROPDOWNS
+  =========================================*/
+
+  --dropdown-bg: rgba(42, 48, 69, .96);
+
+  --dropdown-border: rgba(255, 255, 255, .08);
+
+  --dropdown-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+
+  --dropdown-divider: rgba(255, 255, 255, .08);
+
+  --dropdown-link: #dce2f3;
+
+  --dropdown-link-hover: #9aa4ff;
+
+  --dropdown-hover-bg: rgba(111, 120, 255, .12);
+
+  --dropdown-icon: #A78BFA;
+
+  --dropdown-icon-hover: #C4B5FD;
+
+  --logout: #F87171;
+
+  --logout-hover: #FCA5A5;
+
+  /*=========================================
+    CONFIGURACIÓN
+  =========================================*/
+
+  --settings-icon: #8f97ff;
+
+  --settings-icon-hover: #b2b8ff;
+
+  --settings-active-bg: rgba(111, 120, 255, .18);
+
+  --settings-check: #4ade80;
+  --selected-bg: #4b5272;
+  --selected-border: #98a5ff;
+
+  /*=========================================
+    SUBTITLE BAR
+  =========================================*/
+
+  --subtitle-bg:
+    linear-gradient(rgba(44, 50, 72, .82),
+      rgba(44, 50, 72, .82));
+
+  --subtitle-border:
+    linear-gradient(135deg,
+      rgba(122, 125, 255, .45),
+      rgba(89, 216, 192, .30),
+      rgba(124, 137, 255, .42));
+
+  --subtitle-top-border: rgba(255, 255, 255, .08);
+
+  --subtitle-bottom-border: rgba(0, 0, 0, .22);
+
+  --subtitle-shadow: 0 8px 22px rgba(0, 0, 0, .28);
+
+  --subtitle-text: #d7dff4;
+
+  /*=========================================
+    PROPERTY DETAIL / APARTMENTS
+  =========================================*/
+
+  --property-card-bg:
+    linear-gradient(rgba(48, 55, 78, .82),
+      rgba(48, 55, 78, .82));
+
+  --property-card-border:
+    linear-gradient(135deg,
+      rgba(122, 125, 255, .40),
+      rgba(89, 216, 192, .28),
+      rgba(124, 137, 255, .36));
+
+  --property-card-shadow: 0 10px 26px rgba(0, 0, 0, .30);
+
+  --property-title: var(--text);
+
+  --property-location: var(--text-secondary);
+
+  --property-title-line:
+    linear-gradient(90deg,
+      rgba(143, 151, 255, .75),
+      rgba(89, 216, 192, .60));
+
+  --rating-bg:
+    linear-gradient(135deg,
+      rgba(56, 62, 88, .96),
+      rgba(44, 50, 72, .96));
+
+  --rating-border: rgba(255, 255, 255, .08);
+
+  --rating-shadow: 0 8px 18px rgba(0, 0, 0, .28);
+
+  --gallery-overlay:
+    linear-gradient(135deg,
+      rgba(0, 0, 0, .55),
+      rgba(0, 0, 0, .78));
+
+  --gallery-overlay-hover:
+    linear-gradient(135deg,
+      rgba(0, 0, 0, .65),
+      rgba(0, 0, 0, .85));
+
+  --gallery-text: #ffffff;
+
+  --glass-card: rgba(55, 61, 86, .82);
+
+  --gallery-shadow-main: 0 14px 32px rgba(0, 0, 0, .35);
+
+  --gallery-shadow-secondary: 0 10px 24px rgba(0, 0, 0, .28);
+
+  --gallery-modal-bg: rgba(0, 0, 0, .82);
+
+  --gallery-modal-card: rgba(42, 48, 69, .98);
+
+  --gallery-modal-shadow: 0 20px 45px rgba(0, 0, 0, .45);
+
+  --map-bg: #232b40;
+
+  /*=========================================
+    MODAL
+  =========================================*/
+
+  --modal-bg: var(--card);
+
+  --modal-text: var(--text);
+
+  --modal-overlay: rgba(0, 0, 0, .82);
+
+  --modal-shadow: 0 22px 48px rgba(0, 0, 0, .45);
+
+  /*=========================================
+    TABS
+  =========================================*/
+
+  --tab-bg: rgba(255, 255, 255, .08);
+
+  --tab-bg-hover: rgba(255, 255, 255, .14);
+
+  --tab-border: rgba(143, 151, 255, .18);
+
+  --tab-border-hover: rgba(143, 151, 255, .32);
+
+  --tab-text: var(--text);
+
+  --tab-shadow: 0 4px 12px rgba(0, 0, 0, .22);
+
+  --tab-shadow-hover: 0 8px 18px rgba(0, 0, 0, .30);
+
+  --tab-content-shadow: 0 8px 22px rgba(0, 0, 0, .28);
+
+  /*=========================================
+    HERO
+  =========================================*/
+
+  --hero-accent:
+    linear-gradient(180deg,
+      #8f97ff,
+      #6f78ff);
+
+  /*=========================================
+    ICONOS DE TARJETAS
+  =========================================*/
+
+  --card-icon-bg:
+    linear-gradient(135deg,
+      rgba(111, 120, 255, .20),
+      rgba(89, 216, 192, .12));
+
+  --card-icon-color: #9aa4ff;
+
+  --card-title: var(--text);
+
+  --card-subtitle: var(--text-secondary);
+
+  --card-hover-shadow: 0 18px 40px rgba(0, 0, 0, .38);
+
+  --card-icon-glow: 0 4px 12px rgba(143, 151, 255, .30);
+
+  /*=========================================
+    SIDEBAR MODULES
+  =========================================*/
+
+  --module-hover-bg: rgba(111, 120, 255, .12);
+
+  --module-hover-color: #b2b8ff;
+
+  --module-hover-shadow: 0 8px 22px rgba(0, 0, 0, .35);
+
+  --module-active-bg:
+    linear-gradient(135deg,
+      #8f97ff,
+      #6f78ff);
+
+  --module-active-color: #ffffff;
+
+  --module-active-shadow: 0 12px 26px rgba(111, 120, 255, .30);
+
+  /*=========================================
+    STATUS
+  =========================================*/
+
+  --status-bg: rgba(34, 197, 94, .12);
+
+  --status-color: #7ef0a5;
+
+  --status-dot: #4ade80;
+
+  --status-pulse: rgba(74, 222, 128, .45);
+
+  /*=========================================
+    SYSTEM CARDS
+  =========================================*/
+
+  --system-card-border: rgba(255, 255, 255, .08);
+
+  --system-card-shadow-hover: 0 16px 30px rgba(0, 0, 0, .35);
+
+  /*=========================================
+    ACTION BUTTONS
+  =========================================*/
+
+  --action-btn-bg:
+    linear-gradient(135deg,
+      #8f97ff,
+      #6f78ff);
+
+  --action-btn-text: #ffffff;
+
+  --action-btn-shadow: 0 12px 24px rgba(111, 120, 255, .28);
+
+  --action-btn-shadow-hover: 0 16px 32px rgba(111, 120, 255, .38);
+
+  /*=========================================
+    BOTONES GLOBALES
+  =========================================*/
+  --btn-primary-gradient: linear-gradient(135deg,
+      #7c5cff,
+      #5a67f2);
+
+  --btn-primary-text: #ffffff;
+  --btn-primary-shadow: rgba(90, 103, 242, .45);
+
+  --btn-secondary-bg: rgba(255, 255, 255, .08);
+  --btn-secondary-bg-hover: rgba(255, 255, 255, .14);
+  --btn-secondary-text: #e4e4e7;
+
+  --btn-secondary-border: rgba(255, 255, 255, .08);
+  --btn-secondary-border-hover: rgba(124, 92, 255, .45);
+  --btn-secondary-shadow: rgba(90, 103, 242, .35);
+  --btn-backdrop-blur: 12px;
+
+  /*=========================================
+    GLASSMORPHISM
+  =========================================*/
+
+  --glass-bg: rgba(35, 41, 56, .78);
+  --glass-border: rgba(255, 255, 255, .08);
+  --glass-blur: blur(14px);
+  --glass-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+
+  --accent-primary: #8b8dff;
+
+  /*=========================================
+    GLASS BADGES
+  =========================================*/
+
+  --badge-bg: rgba(40, 48, 68, .45);
+  --badge-border: rgba(255, 255, 255, .12);
+  --badge-text: #ffffff;
+  --badge-bg-hover: rgba(55, 65, 90, .60);
+  --badge-shadow: 0 8px 20px rgba(0, 0, 0, .35);
+
+  /*=========================================
+    CARDS
+  =========================================*/
+
+  --card-bg: rgba(34, 40, 56, .92);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+
+  /*=========================================
+    ICONOS DE INFORMACIÓN
+  =========================================*/
+
+  --icon-primary: #8b8dff;
+
+  /*=========================================
+    SOMBRAS DE HOVER
+  =========================================*/
+
+  --shadow-hover-soft: 0 10px 24px rgba(0, 0, 0, .35);
+
+  /*=========================================
+    TEXTO SECUNDARIO INTENSO
+  =========================================*/
+
+  --text-muted-strong: #c7cedb;
+
+  /*=========================================
+    ACENTOS
+  =========================================*/
+
+  --heading-accent: #aeb8ff;
+  --icon-accent: #9ca3ff;
+  --text-muted: #c5cad5;
+
+  /*=========================================
+    EFECTOS Y SUPERFICIES
+  =========================================*/
+
+  /* Sombras */
+  --shadow-medium: 0 12px 32px rgba(0, 0, 0, .35);
+
+  /* Divisores */
+  --divider-color: rgba(129, 140, 248, .20);
+
+  /* Fondos destacados */
+  --surface-highlight:
+    linear-gradient(135deg,
+      rgba(99, 102, 241, .16),
+      rgba(139, 92, 246, .12));
+
+  /* Bordes destacados */
+  --border-highlight: rgba(129, 140, 248, .20);
+
+  /* Estados de enfoque */
+  --focus-ring: 0 0 0 5px rgba(129, 140, 248, .22);
+
+  /*=========================================
+    PROGRESS TRACK
+  =========================================*/
+
+  --progress-track: rgba(255, 255, 255, .08);
+
+  --glass-border: rgba(255, 255, 255, .08);
+
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, .04);
+
+  --glass-highlight-hover: inset 0 1px 0 rgba(255, 255, 255, .08);
+
+  /*=========================================
+    FOTO DE PERFIL
+  =========================================*/
+
+  --profile-photo-border: rgba(143, 151, 255, .55);
+
+  --profile-photo-bg:
+    radial-gradient(circle at 30% 25%,
+      rgba(255, 255, 255, .18),
+      rgba(255, 255, 255, .06) 45%,
+      transparent 70%),
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .40),
+      rgba(99, 102, 241, .35) 45%,
+      rgba(45, 212, 191, .32));
+
+  --profile-photo-icon: #9aa4ff;
+
+  --profile-photo-shadow:
+    0 15px 35px rgba(0, 0, 0, .35),
+    inset 0 0 30px rgba(255, 255, 255, .08);
+
+  --calendar-day-color: #ffffff;
+
+  /*=========================================
+    ESTADO VACÍO - PRÓXIMA RESERVA
+  =========================================*/
+
+  --summary-empty-bg: rgba(255, 255, 255, .12);
+  --summary-empty-border: rgba(255, 255, 255, .08);
+
+  --summary-empty-title: #f4f6ff;
+  --summary-empty-text: #e2e6f2;
+
+  /*=========================================
+    ICONOS - RESUMEN DEL PERFIL
+  =========================================*/
+
+  --summary-email-icon-bg: rgba(99, 102, 241, .16);
+  --summary-email-icon-color: #9aa4ff;
+
+  --summary-member-icon-bg: rgba(37, 99, 235, .16);
+  --summary-member-icon-color: #60a5fa;
+
+  --summary-status-icon-bg: rgba(22, 163, 74, .16);
+  --summary-status-icon-color: #4ade80;
+
+  /*=========================================
+    HISTORIAL DE RESERVAS — ENCABEZADO
+  =========================================*/
+
+  --reservations-header-bg:
+    linear-gradient(135deg,
+      rgba(55, 61, 86, .92),
+      rgba(45, 52, 75, .88));
+
+  --reservations-header-border: rgba(143, 151, 255, .16);
+
+  --reservations-header-shadow: 0 14px 35px rgba(0, 0, 0, .30);
+
+  --reservations-header-icon-bg: rgba(111, 120, 255, .18);
+
+  --reservations-header-icon: #9aa4ff;
+
+  --reservations-header-title: var(--text);
+
+  --reservations-header-description: var(--text-secondary);
+
+  --reservations-header-accent:
+    linear-gradient(90deg,
+      #8f97ff,
+      #aeb8ff,
+      #59d8c0);
+
+  /*=========================================
+    HISTORIAL DE RESERVAS — ESTADÍSTICAS
+  =========================================*/
+
+  --reservation-stat-total-bg: rgba(139, 92, 246, .16);
+  --reservation-stat-total-border: rgba(167, 139, 250, .24);
+
+  --reservation-stat-upcoming-bg: rgba(37, 99, 235, .15);
+  --reservation-stat-upcoming-border: rgba(96, 165, 250, .24);
+
+  --reservation-stat-finished-bg: rgba(34, 197, 94, .14);
+  --reservation-stat-finished-border: rgba(74, 222, 128, .22);
+
+  --reservation-stat-shadow: 0 10px 28px rgba(0, 0, 0, .28);
+
+  --reservation-stat-shadow-hover: 0 14px 32px rgba(0, 0, 0, .38);
+
+  /*=========================================
+    HISTORIAL DE RESERVAS — ICONOS ESTADÍSTICAS
+  =========================================*/
+
+  --reservation-stat-total-icon-bg: rgba(139, 92, 246, .22);
+  --reservation-stat-total-icon-color: #c4b5fd;
+
+  --reservation-stat-upcoming-icon-bg: rgba(37, 99, 235, .20);
+  --reservation-stat-upcoming-icon-color: #93c5fd;
+
+  --reservation-stat-finished-icon-bg: rgba(34, 197, 94, .20);
+  --reservation-stat-finished-icon-color: #86efac;
+
+  /*=========================================
+    BOTÓN DETALLES — RESERVAS
+  =========================================*/
+
+  --reservation-details-bg: rgba(111, 120, 255, .14);
+  --reservation-details-border: rgba(143, 151, 255, .20);
+  --reservation-details-text: #aeb8ff;
+
+  --reservation-details-hover-bg:
+    linear-gradient(135deg,
+      #8f97ff,
+      #6f78ff);
+
+  --reservation-details-hover-text: #ffffff;
+
+  --reservation-details-hover-shadow: 0 8px 18px rgba(111, 120, 255, .30);
+
+  /*=========================================
+    HISTORIAL DE RESERVAS
+  =========================================*/
+
+  --reservations-history-bg: rgba(34, 40, 56, .92);
+
+  --reservations-history-shadow: 0 14px 34px rgba(0, 0, 0, .35);
+
+  --reservations-history-icon-bg: rgba(111, 120, 255, .16);
+
+  --reservations-history-icon-color: #aeb8ff;
+
+  --reservations-history-count-bg: rgba(111, 120, 255, .14);
+
+  --reservations-history-count-border: rgba(143, 151, 255, .20);
+
+  --reservations-history-count-color: #aeb8ff;
+
+  --reservation-search-bg: rgba(255, 255, 255, .06);
+  --reservation-search-bg-focus: rgba(255, 255, 255, .09);
+  --reservation-search-border: rgba(255, 255, 255, .10);
+
+  --reservation-search-icon: #aeb7d0;
+  --reservation-search-placeholder: #8992aa;
+
+  --reservation-history-bg:
+    linear-gradient(135deg,
+      rgba(70, 66, 105, .55),
+      rgba(48, 72, 68, .55));
+
+  --reservation-history-border: rgba(143, 151, 255, .18);
+
+  --reservation-history-border-hover: rgba(143, 151, 255, .35);
+
+  --reservation-history-shadow: 0 6px 18px rgba(0, 0, 0, .25);
+
+  --reservation-history-shadow-hover: 0 10px 24px rgba(0, 0, 0, .35);
+
+  --reservation-history-title: var(--text);
+
+  --reservation-history-location: #9aa4ff;
+
+  --reservation-history-guests: #c5cad5;
+
+  --reservation-history-icon: #9aa4ff;
+
+  /*=========================================
+    ESTADO VACÍO — HISTORIAL DE RESERVAS
+  =========================================*/
+
+  --reservation-empty-bg:
+    linear-gradient(135deg,
+      rgba(70, 66, 105, .42),
+      rgba(48, 72, 68, .42));
+
+  --reservation-empty-border: rgba(143, 151, 255, .16);
+
+  --reservation-empty-shadow: 0 8px 22px rgba(0, 0, 0, .28);
+
+  --reservation-empty-icon-bg:
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .20),
+      rgba(99, 102, 241, .14));
+
+  --reservation-empty-icon: #9aa4ff;
+
+  --reservation-empty-title: var(--text);
+
+  --reservation-empty-text: var(--text-secondary);
+
+  /*=========================================
+    PAGINACIÓN — HISTORIAL DE RESERVAS
+  =========================================*/
+
+  --reservation-pagination-bg: rgba(55, 61, 86, .72);
+  --reservation-pagination-border: rgba(255, 255, 255, .10);
+  --reservation-pagination-text: #c9d0e4;
+
+  --reservation-pagination-hover-bg: rgba(143, 151, 255, .14);
+  --reservation-pagination-hover-border: rgba(143, 151, 255, .28);
+  --reservation-pagination-hover-text: #aeb8ff;
+
+  --reservation-pagination-active-bg: #6f78ff;
+  --reservation-pagination-active-border: #6f78ff;
+  --reservation-pagination-active-text: #ffffff;
+
+  --reservation-pagination-active-shadow: 0 6px 16px rgba(111, 120, 255, .30);
+
+  /*=========================================
+    BANNER — PRÓXIMA AVENTURA
+  =========================================*/
+
+  --reservation-promo-bg:
+    linear-gradient(135deg,
+      rgba(122, 125, 255, .14) 0%,
+      rgba(89, 216, 192, .12) 50%,
+      rgba(124, 137, 255, .14) 100%);
+
+  --reservation-promo-border: rgba(143, 151, 255, .20);
+
+  --reservation-promo-shadow: 0 12px 28px rgba(0, 0, 0, .28);
+
+  --reservation-promo-icon-bg: rgba(255, 255, 255, .08);
+  --reservation-promo-icon-border: rgba(255, 255, 255, .12);
+  --reservation-promo-icon-color: #9aa4ff;
+
+  --reservation-promo-icon-shadow: 0 6px 18px rgba(111, 120, 255, .20);
+
+  --reservation-promo-title: var(--text);
+  --reservation-promo-text: var(--text-secondary);
+
+  --reservation-promo-button-bg:
+    linear-gradient(135deg,
+      #8f97ff,
+      #6f78ff);
+
+  --reservation-promo-button-text: #ffffff;
+
+  --reservation-promo-button-shadow: 0 8px 18px rgba(111, 120, 255, .28);
+
+  --reservation-promo-button-shadow-hover: 0 12px 26px rgba(111, 120, 255, .38);
+
+  /*=========================================
+    MODAL — DETALLES DE LA RESERVA
+  =========================================*/
+
+  --reservation-modal-overlay: rgba(0, 0, 0, .68);
+
+  --reservation-modal-bg: rgba(42, 48, 69, .98);
+
+  --reservation-modal-shadow:
+    0 24px 60px rgba(0, 0, 0, .48),
+    0 8px 24px rgba(111, 120, 255, .10);
+
+  --reservation-modal-icon-bg:
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .18),
+      rgba(111, 120, 255, .14));
+
+  --reservation-modal-icon-border: rgba(143, 151, 255, .16);
+
+  --reservation-modal-icon-color: #9aa4ff;
+
+  --reservation-modal-label: #aeb7cb;
+
+  --reservation-modal-title: var(--text);
+
+  --reservation-modal-close-bg: rgba(255, 255, 255, .08);
+  --reservation-modal-close-border: rgba(255, 255, 255, .08);
+  --reservation-modal-close-color: #c7cedb;
+
+  --reservation-modal-close-hover-bg: rgba(111, 120, 255, .16);
+  --reservation-modal-close-hover-border: rgba(143, 151, 255, .24);
+  --reservation-modal-close-hover-color: #aeb8ff;
+
+  --reservation-modal-property-bg:
+    linear-gradient(135deg,
+      rgba(51, 58, 82, .92),
+      rgba(44, 50, 72, .92));
+
+  --reservation-modal-property-border: rgba(255, 255, 255, .08);
+
+  --reservation-modal-property-type: #aeb8ff;
+  --reservation-modal-property-location: #c9d0e4;
+
+  /*=========================================
+    MODAL — DETALLES INTERNOS
+  =========================================*/
+
+  --reservation-modal-detail-bg: rgba(55, 61, 86, .72);
+  --reservation-modal-detail-border: rgba(255, 255, 255, .08);
+
+  --reservation-modal-detail-shadow: 0 6px 16px rgba(0, 0, 0, .22);
+
+  --reservation-modal-detail-hover-border: rgba(143, 151, 255, .20);
+
+  --reservation-modal-detail-hover-shadow: 0 9px 20px rgba(0, 0, 0, .30);
+
+  --reservation-modal-detail-icon-bg:
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .18),
+      rgba(111, 120, 255, .14));
+
+  --reservation-modal-detail-icon-color: #9aa4ff;
+
+  --reservation-modal-detail-label: #aeb7cb;
+  --reservation-modal-detail-value: #eef2ff;
+
+  /*=========================================
+    IDENTIFICADORES
+  =========================================*/
+
+  --reservation-modal-identifier-bg:
+    linear-gradient(135deg,
+      rgba(55, 61, 86, .72),
+      rgba(44, 50, 72, .72));
+
+  --reservation-modal-identifier-border: rgba(255, 255, 255, .08);
+
+  --reservation-modal-identifier-label: #aeb7cb;
+  --reservation-modal-identifier-value: #eef2ff;
+
+  /*=========================================
+    TOTAL PAGADO
+  =========================================*/
+
+  --reservation-modal-total-bg:
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .14),
+      rgba(89, 216, 192, .10),
+      rgba(111, 120, 255, .14));
+
+  --reservation-modal-total-border: rgba(143, 151, 255, .18);
+
+  --reservation-modal-total-shadow: 0 8px 20px rgba(0, 0, 0, .22);
+
+  --reservation-modal-total-label: #c9d0e4;
+  --reservation-modal-total-value: #aeb8ff;
+
+}
+
+/*=========================================
+  COMPONENTES GLOBALES DEL NAVBAR
+=========================================*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: transparent;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(45deg,
+      var(--bg1),
+      var(--bg2),
+      var(--bg3));
+  background-size: 200% 200%;
+  animation: bgMove 20s ease infinite;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+@keyframes bgMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+h1 {
+  letter-spacing: 0.5px;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+nav {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================
+  LOGO Y BRANDING
+========================================== */
+.logo {
+  height: 78px;
+  width: auto;
+  margin-right: 10px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/*=========================================
+  TITULO SERENITY CONFORT
+=========================================*/
+.titulo {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1;
+  margin: 0;
+  color: var(--text);
+}
+
+.serenity {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 1px;
+  transform: skew(-10deg);
+  display: inline-block;
+  opacity: 0.9;
+}
+
+.confort {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 1px;
+  transform: skew(-8deg);
+  display: inline-block;
+  color: var(--primary-dark);
+}
+
+/*=========================================
+  HEADER PRINCIPAL
+=========================================*/
+.header-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================
+  NAVBAR
+========================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  height: 80px;
+  padding: 15px 80px;
+  background:
+    var(--navbar-gradient) padding-box,
+    var(--navbar-border) border-box;
+  background-size: 200% 200%;
+  animation: none;
+  border: 1.5px solid transparent;
+  border-radius: 0px 0px 16px 16px;
+  box-shadow: var(--shadow-soft);
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  user-select: none;
+}
+
+.navbar:hover {
+  animation: gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.navbar::after {
+  display: none;
+  content: "";
+  position: absolute;
+  padding: 1px;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0px;
+  border-radius: 0px 0px 16px 16px;
+  opacity: 0.9;
+  box-shadow: var(--navbar-glow);
+}
+
+/*=========================================
+  SUBTITLE NAVBAR
+=========================================*/
+.catalog-subtitle-bar {
+  width: 100%;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  padding-top: 8px;
+  background:
+    var(--subtitle-bg) padding-box,
+    var(--subtitle-border) border-box;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-top: 1px solid var(--subtitle-top-border);
+  border-bottom: 1px solid var(--subtitle-bottom-border);
+  backdrop-filter: blur(12px);
+  border-radius: 0px 0px 16px 16px;
+  box-shadow: var(--subtitle-shadow);
+  opacity: 0.96;
+}
+
+.catalog-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  line-height: 1;
+  transform: translateY(1px);
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-btn {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  color: var(--icon-color);
+  background: var(--icon-bg);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  user-select: none;
+}
+
+.icon-btn:hover {
+  transform: translateY(-2px);
+  background: var(--icon-bg-hover);
+  box-shadow: var(--icon-shadow);
+}
+
+.icon-btn.active {
+  color: var(--icon-active);
+  box-shadow: var(--icon-shadow-active);
+}
+
+.icon-btn:focus,
+.icon-btn:active {
+  background: var(--icon-bg-focus);
+  box-shadow: var(--icon-shadow-focus);
+  transform: translateY(-2px);
+}
+
+/*=========================================
+  BOTONES DE ACCIÓN
+=========================================*/
+.primary-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 55px;
+  min-width: 250px;
+  padding: 0 30px;
+  border: none;
+  border-radius: 12px;
+  background: var(--btn-primary-gradient);
+  color: var(--btn-primary-text);
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px var(--btn-primary-shadow);
+}
+
+.secondary-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 55px;
+  min-width: 140px;
+  padding: 0 26px;
+  border: 1px solid var(--btn-secondary-border);
+  border-radius: 12px;
+  background: var(--btn-secondary-bg);
+  backdrop-filter: blur(var(--btn-backdrop-blur));
+  color: var(--btn-secondary-text);
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.secondary-btn:hover {
+  transform: translateY(-2px);
+  background: var(--btn-secondary-bg-hover);
+  border-color: var(--btn-secondary-border-hover);
+  box-shadow: 0 10px 24px var(--btn-secondary-shadow);
+}
+
+/*=========================================
+  FOOTER
+=========================================*/
+.footer {
+  width: 100%;
+  padding: 18px 24px;
+  text-align: center;
+  background:
+    var(--subtitle-bg) padding-box,
+    var(--subtitle-border) border-box;
+  border: 1px solid transparent;
+  border-top: 1px solid var(--subtitle-top-border);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--subtitle-shadow);
+  color: var(--subtitle-text);
+}
+
+.footer p {
+  margin: 0;
+  font-size: .95rem;
+  font-weight: 500;
+}
+
+/*=========================================
+  CONTENEDORES DE MENÚS
+=========================================*/
+
+.notifications-menu,
+.profile-menu,
+.settings-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.profile-menu {
+  height: 46px;
+}
+
+/*=========================================
+  DROPDOWNS (BASE)
+=========================================*/
+
+.notifications-dropdown,
+.profile-dropdown,
+.settings-dropdown {
+  position: absolute;
+  right: 0;
+  background: var(--dropdown-bg);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--dropdown-border);
+  box-shadow: var(--dropdown-shadow);
+  padding: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .30s ease;
+  z-index: 1000;
+}
+
+/*=========================================
+  NOTIFICACIONES
+=========================================*/
+
+.notifications-dropdown {
+  position: absolute;
+  top: 65px;
+  right: 0;
+  width: 260px;
+  background: var(--dropdown-bg);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--dropdown-border);
+  border-radius: 20px;
+  box-shadow: var(--dropdown-shadow);
+  padding: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: .30s ease;
+  z-index: 1000;
+}
+
+.notifications-menu.active .notifications-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.notifications-dropdown h4,
+.settings-dropdown h4,
+.dropdown-header h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.empty-notifications {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.empty-notifications svg {
+  width: 30px;
+  height: 30px;
+  color: var(--text-secondary);
+}
+
+.empty-notifications p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/*=========================================
+  PERFIL
+=========================================*/
+
+.profile-btn {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0px 8px;
+  background: var(--profile-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--profile-border);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: .30s ease;
+  user-select: none;
+}
+
+.profile-btn:hover {
+  transform: translateY(-2px);
+  background: var(--profile-bg-hover);
+  box-shadow: var(--profile-shadow-hover);
+}
+
+.profile-avatar {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: var(--avatar-gradient);
+  color: var(--avatar-text);
+  font-family: "Poppins", sans-serif;
+  font-size: .85rem;
+  font-weight: 600;
+  box-shadow: var(--avatar-shadow);
+}
+
+.profile-avatar.large {
+  width: 56px;
+  height: 56px;
+  font-size: 1.15rem;
+}
+
+.profile-btn svg {
+  width: 18px;
+  height: 18px;
+  margin-left: 2px;
+  color: var(--profile-icon);
+  transition: .25s ease;
+}
+
+.profile-menu.active .profile-btn svg {
+  transform: rotate(180deg);
+}
+
+.profile-dropdown {
+  top: 63px;
+  right: 0;
+  width: 260px;
+  background: var(--dropdown-bg);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--dropdown-border);
+  border-radius: 18px;
+  box-shadow: var(--dropdown-shadow);
+  padding: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: .30s ease;
+  z-index: 1000;
+}
+
+.profile-menu.active .profile-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dropdown-header span {
+  font-size: .82rem;
+  color: var(--text-secondary);
+}
+
+.dropdown-divider {
+  height: 1px;
+  margin: 18px 0;
+  background: var(--dropdown-divider);
+}
+
+/*=========================================
+  OPCIONES DEL PERFIL
+=========================================*/
+
+.profile-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  color: var(--dropdown-link);
+  text-decoration: none;
+  transition: .25s;
+}
+
+.profile-dropdown a:hover {
+  background: var(--dropdown-hover-bg);
+  color: var(--dropdown-link-hover);
+  transform: translateX(4px);
+}
+
+.profile-dropdown a svg {
+  color: var(--dropdown-icon);
+}
+
+.profile-dropdown a:hover svg {
+  color: var(--dropdown-icon-hover);
+}
+
+/*=========================================
+  LOGOUT
+=========================================*/
+
+.profile-dropdown a.logout {
+  color: var(--logout);
+}
+
+.profile-dropdown a.logout svg {
+  color: var(--logout);
+}
+
+.profile-dropdown a.logout:hover {
+  color: var(--logout-hover);
+}
+
+.profile-dropdown a.logout:hover svg {
+  color: var(--logout-hover);
+}
+
+/*=========================================
+  MENÚ DE CONFIGURACIÓN
+=========================================*/
+
+.settings-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.settings-dropdown {
+  top: 65px;
+  right: 0;
+  width: 250px;
+  background: var(--dropdown-bg);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--dropdown-border);
+  border-radius: 20px;
+  box-shadow: var(--dropdown-shadow);
+  padding: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: .30s ease;
+  z-index: 1000;
+}
+
+.settings-menu.active .settings-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.settings-dropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: none;
+  background: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: .95rem;
+  color: var(--dropdown-link);
+  transition: .25s ease;
+  text-align: left;
+}
+
+.settings-dropdown button:hover {
+  background: var(--dropdown-hover-bg);
+  color: var(--dropdown-link-hover);
+  transform: translateX(4px);
+}
+
+.settings-dropdown button svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--settings-icon);
+  transition: .25s ease;
+}
+
+.settings-dropdown button:hover svg {
+  color: var(--settings-icon-hover);
+}
+
+/*=========================================
+  SETTINGS VIEWS
+=========================================*/
+
+.settings-view {
+  display: none;
+  animation: fadeSettings .25s ease;
+}
+
+.settings-view.active {
+  display: block;
+}
+
+@keyframes fadeSettings {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.back-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: none;
+  background: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--dropdown-link);
+  transition: .25s ease;
+}
+
+.back-btn:hover {
+  background: var(--dropdown-hover-bg);
+  color: var(--dropdown-link-hover);
+}
+
+.back-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.settings-option {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: transparent;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.settings-option:hover {
+  background: var(--dropdown-hover-bg);
+}
+
+.settings-option.active-theme {
+  background: var(--settings-active-bg);
+  color: var(--dropdown-link-hover);
+}
+
+.settings-option svg:last-child {
+  opacity: 0;
+  transition: .25s ease;
+}
+
+.settings-option.active-theme svg:last-child {
+  opacity: 1;
+  color: var(--settings-check);
+}
+
+.option-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-check {
+  opacity: 0;
+  transition: .25s;
+}
+
+.settings-option.active-theme .theme-check {
+  opacity: 1;
+}
+
+/*=========================================
+  HEADER RESPONSIVE
+=========================================*/
+
+@media (max-width: 768px) {
+
+  /*---------- Contenedor de iconos ----------*/
+  .header-icons {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  /*---------- Menús desplegables ----------*/
+  .notifications-menu,
+  .profile-menu,
+  .settings-menu {
+    position: relative;
+  }
+
+  .notifications-dropdown,
+  .profile-dropdown,
+  .settings-dropdown {
+    top: calc(100% + 12px);
+    transform: translateX(50%) translateY(-10px);
+    width: min(300px, calc(100vw - 30px));
+    max-width: 300px;
+  }
+
+  /* Animación cuando se abren */
+  .notifications-menu.active .notifications-dropdown,
+  .profile-menu.active .profile-dropdown,
+  .settings-menu.active .settings-dropdown {
+    transform: translateX(50%) translateY(0);
+  }
+}

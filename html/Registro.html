@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <Title> Registro | Serenity Confort </Title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link type="text/css" rel="stylesheet" href="/materialize/css/materialize.min.css" media="screen,projection" />
+
+    <link rel="stylesheet" href="/materialize/css/Theme.css">
+    <link rel="stylesheet" href="/materialize/css/Registro.css">
+
+    <link rel="alternate" href="http://127.0.0.1:3000/materialize/html/Registro.html" hreflang="es-ES">
+    <link rel="canonical" href="http://127.0.0.1:3000/materialize/html/Registro.html">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6a6af0">
+    <meta name="description"
+        content="Crea tu cuenta en Serenity Confort y accede al sistema de gestión de apartamentos y administración residencial.">
+
+    <link rel="icon" type="image/png" sizes="128x128" href="/materialize/img/Logo SC 512.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-container">
+
+            <img src="/materialize/img/Logo SC 512.png" class="logo" id="Icono_SC" title="Serenity Confort"
+                alt="Logo de Serenity Confort">
+
+            <h1 class="titulo">
+
+                <span class="serenity"> Serenity </span>
+
+                <span class="confort"> Confort </span>
+
+            </h1>
+
+        </div>
+
+    </header>
+
+    <main class="registro-container">
+
+        <section class="registro-image">
+
+            <div class="hero-content">
+
+                <div class="hero-header">
+
+                    <h3> Encuentra el lugar perfecto para cada estadía </h3>
+
+                    <p>
+                        Descubre apartamentos cuidadosamente seleccionados y administra tus reservas desde una
+                        plataforma diseñada para ofrecer rapidez, seguridad y comodidad.
+                    </p>
+
+                </div>
+
+                <div class="hero-illustration">
+
+                    <img src="/materialize/img/People and laptop.png"
+                        alt="Personas reservando apartamentos desde Serenity Confort">
+
+                </div>
+
+                <div class="hero-benefits">
+
+                    <div class="benefit-item">
+
+                        <i data-lucide="shield-check"></i>
+
+                        <span> Información protegida </span>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i data-lucide="calendar-check-2"></i>
+
+                        <span> Reservas rápidas y seguras </span>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i data-lucide="building-2"></i>
+
+                        <span> Apartamentos modernos y cómodos </span>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <i data-lucide="smartphone"></i>
+
+                        <span> Disponible desde cualquier dispositivo </span>
+
+                    </div>
+
+                </div>
+
+                <p class="hero-footer">
+
+                    Más que una plataforma de reservas,
+                    una experiencia diseñada para tu comodidad.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="registro-card">
+
+            <div class="registro-header">
+
+                <h2> Bienvenido a Serenity Confort </h2>
+
+                <p> Crea tu cuenta y comienza a reservar apartamentos de forma rápida, segura y desde cualquier lugar.
+                </p>
+
+            </div>
+
+            <form class="registro-form">
+
+                <div class="input-group">
+
+                    <label for="nombre"> Nombre Completo </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="user-round"></i>
+
+                        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo"
+                            maxlength="80" autocomplete="name" required>
+
+                    </div>
+
+                    <div class="messages">
+
+                        <small class="error-message" aria-live="polite"></small>
+
+                        <small class="warning-message"></small>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="correo"> Correo electrónico </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="mail"></i>
+
+                        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" maxlength="100"
+                            autocomplete="email" required>
+
+                    </div>
+
+                    <small class="error-message" aria-live="polite"></small>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="password"> Contraseña </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="lock-keyhole"></i>
+
+                        <input type="password" id="password" name="password" placeholder="••••••••" minlength="8"
+                            maxlength="64" autocomplete="new-password" required>
+
+                        <button type="button" class="toggle-password" data-target="password"
+                            aria-label="Mostrar contraseña">
+
+                            <i data-lucide="eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <small class="error-message" aria-live="polite"></small>
+
+                    <div class="password-feedback">
+
+                        <div class="password-strength">
+
+                            <div class="strength-bar">
+
+                                <div class="strength-fill"></div>
+
+                            </div>
+
+                            <span class="strength-text"> Seguridad: Muy débil </span>
+
+                        </div>
+
+                        <ul class="password-rules">
+
+                            <li id="rule-length"> Mínimo 8 caracteres </li>
+
+                            <li id="rule-uppercase"> Una letra mayúscula </li>
+
+                            <li id="rule-lowercase"> Una letra minúscula </li>
+
+                            <li id="rule-number"> Un número </li>
+
+                            <li id="rule-special"> Un carácter especial </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="confirmar"> Confirmar Contraseña </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="shield-check"></i>
+
+                        <input type="password" id="confirmar" name="confirmar" placeholder="••••••••" minlength="8"
+                            maxlength="64" autocomplete="new-password" required>
+
+                        <button type="button" class="toggle-password" data-target="confirmar"
+                            aria-label="Mostrar contraseña">
+
+                            <i data-lucide="eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <small class="error-message" aria-live="polite"></small>
+
+                </div>
+
+                <div class="terms-group">
+
+                    <label for="check">
+
+                        <input type="checkbox" id="check" required>
+
+                        <span>
+                            Confirmo que la información proporcionada es correcta y acepto las <a
+                                href="Condiciones_Uso.html" class="terms-link">
+                                Condiciones de uso </a> de Serenity Confort
+                        </span>
+
+                    </label>
+
+                </div>
+
+                <button type="submit" class="submit-btn"> Crear mi cuenta </button>
+
+            </form>
+
+            <div class="registro-extra">
+
+                <div class="divider">
+
+                    <span> O continuar con </span>
+
+                </div>
+
+                <button type="button" class="google-btn" disabled> Continuar con Google </button>
+
+                <p class="google-note"> Disponible en una futura actualización. </p>
+
+            </div>
+
+            <div class="login-link">
+
+                <p> ¿Ya tienes cuenta? <a href="Login.html"> Inicia sesión </a> </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <aside class="toast-success" id="toastSuccess" aria-live="polite">
+
+        <i data-lucide="badge-check"></i>
+
+        <div>
+
+            <strong> Cuenta creada correctamente </strong>
+
+            <p> Serás redirigido al inicio de sesión. </p>
+
+        </div>
+
+    </aside>
+
+    <footer class="footer">
+
+        <p> © 2026 Serenity Confort </p>
+
+        <p class="credits">
+
+            Ilustración por
+            <a href="https://storyset.com/web" target="_blank" rel="noopener noreferrer"> Storyset </a>
+
+        </p>
+
+    </footer>
+
+    <script type="text/javascript" src="/materialize/js/materialize.min.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="/materialize/js/registro.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

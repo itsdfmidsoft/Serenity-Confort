@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Inicio de sesión | Serenity Confort </title>
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link type="text/css" rel="stylesheet" href="/materialize/css/materialize.min.css" media="screen,projection" />
+
+    <link rel="stylesheet" href="/materialize/css/Theme.css">
+    <link rel="stylesheet" href="/materialize/css/Login.css">
+
+    <link rel="alternate" href="http://127.0.0.1:3000/materialize/html/Login.html" hreflang="es-ES">
+    <link rel="canonical" href="http://127.0.0.1:3000/materialize/html/Login.html">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6a6af0">
+    <meta name="description"
+        content="Inicia sesión en Serenity Confort y descubre la variadad de lugares que tenemos para ti.">
+
+    <link rel="icon" type="image/png" sizes="128x128" href="/materialize/img/Logo SC 512.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-container">
+
+            <img src="/materialize/img/Logo SC 512.png" class="logo" id="Icono_SC" title="Serenity Confort"
+                alt="Logo de Serenity Confort">
+
+            <h1 class="titulo">
+
+                <span class="serenity"> Serenity </span>
+
+                <span class="confort"> Confort </span>
+
+            </h1>
+
+        </div>
+
+    </header>
+
+    <main class="login-container">
+
+        <section class="login-image">
+
+            <div class="hero-content">
+
+                <div class="hero-header">
+
+                    <h3> Bienvenido nuevamente </h3>
+
+                    <p>
+                        Accede a tu cuenta para administrar tus reservas,
+                        consultar tu historial y continuar disfrutando de
+                        Serenity Confort.
+                    </p>
+
+                </div>
+
+                <div class="hero-illustration">
+
+                    <img src="/materialize/img/Login.png" alt="Usuario iniciando sesión en Serenity Confort">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="login-card">
+
+            <div class="login-header">
+
+                <h2> Inicia Sesión </h2>
+
+                <p> Ingresa y empieza a disfrutar de tu proxima aventura </p>
+
+            </div>
+
+            <form class="login-form" novalidate>
+
+                <div class="input-group">
+
+                    <label for="correo"> Correo electrónico </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="mail"></i>
+
+                        <input type="email" id="correo" autocomplete="email"
+                            placeholder="Ingresa tu correo electrónico">
+
+                    </div>
+
+                    <div class="messages">
+
+                        <span class="error-message"></span>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="password"> Contraseña </label>
+
+                    <div class="input-wrapper">
+
+                        <i data-lucide="lock-keyhole"></i>
+
+                        <input type="password" id="password" autocomplete="current-password"
+                            placeholder="Ingresa tu contraseña">
+
+                        <button type="button" class="toggle-password" data-target="password"
+                            aria-label="Mostrar contraseña">
+
+                            <i data-lucide="eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="messages">
+
+                        <span class="error-message"></span>
+
+                    </div>
+
+                </div>
+
+                <div class="forgot-password">
+
+                    <a href="Recuperar_contraseña.html"> ¿Olvidaste tu contraseña? </a>
+
+                </div>
+
+                <button type="submit" class="submit-btn"> Iniciar Sesión </button>
+
+            </form>
+
+            <div class="registry-link">
+
+                <p> ¿No tienes cuenta? <a href="Registro.html"> Regístrate </a> </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="toastSuccess" class="toast-success">
+
+        <i data-lucide="badge-check"></i>
+
+        <div>
+
+            <strong> ¡Bienvenido! </strong>
+
+            <p> Inicio de sesión realizado correctamente. </p>
+
+        </div>
+
+    </div>
+
+    <footer class="footer">
+
+        <p> © 2026 Serenity Confort </p>
+
+        <p class="credits">
+
+            Ilustración por
+            <a href="https://storyset.com/web" target="_blank" rel="noopener noreferrer"> Storyset </a>
+
+        </p>
+
+    </footer>
+
+    <script type="text/javascript" src="/materialize/js/materialize.min.js"></script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="/materialize/js/seedUsers.js"></script>
+    <script src="/materialize/js/login.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

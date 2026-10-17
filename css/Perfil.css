@@ -1,0 +1,1155 @@
+/*=========================================
+  SUBTITLE NAVBAR
+=========================================*/
+.catalog-subtitle-bar {
+  margin-top: -15px;
+}
+
+.catalog-subtitle {
+  padding-left: 130px;
+}
+
+.profile-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  padding: 40px 80px 40px;
+  align-items: start;
+  flex: 1;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 40px 0;
+  min-height: fit-content;
+  border-radius: 30px;
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.profile-title {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.profile-divider {
+  width: 75px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg,
+      var(--primary),
+      var(--primary-dark));
+  margin: 6px auto 28px;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--profile-photo-bg);
+  border: 2px solid var(--profile-photo-border);
+  box-shadow: var(--profile-photo-shadow);
+  transition: .3s ease;
+}
+
+.profile-photo:hover {
+  transform: translateY(-3px);
+}
+
+.profile-photo svg {
+  width: 70px;
+  height: 70px;
+  color: var(--profile-photo-icon);
+}
+
+/*=========================================*
+  INFORMACIÓN DEL PERFIL
+==========================================*/
+.profile-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 10px;
+}
+
+.profile-name {
+  margin: 0;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text);
+  letter-spacing: -.4px;
+}
+
+/*=========================================*
+  BADGES DE ROL
+==========================================*/
+.role-badges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0 26px;
+}
+
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .3px;
+  color: #fff;
+  background-size: 400% 400%;
+  background-position: 0% 50%;
+  animation: badgePulse 5s ease-in-out infinite;
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+  user-select: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .10);
+}
+
+.role-badge svg {
+  width: 15px;
+  height: 15px;
+  color: #fff;
+  stroke-width: 2.2;
+  flex-shrink: 0;
+}
+
+.role-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .18);
+}
+
+/*=========================================*
+  ANIMACIÓN DE BADGES
+==========================================*/
+@keyframes badgePulse {
+  0% {
+    filter: brightness(100%);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .10);
+  }
+
+  50% {
+    filter: brightness(105%);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .14);
+  }
+
+  100% {
+    filter: brightness(100%);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .10);
+  }
+}
+
+/*=========================================*
+  VARIANTES DE BADGES
+==========================================*/
+.role-badge.usuario {
+  background: linear-gradient(90deg,
+      #8b5cf6,
+      #6366f1,
+      #a855f7);
+  animation-delay: 0s;
+}
+
+.role-badge.admin {
+  background: linear-gradient(90deg,
+      #2563eb,
+      #3b82f6,
+      #60a5fa);
+  animation-delay: 1.5s;
+}
+
+.role-badge.developer {
+  background: linear-gradient(90deg,
+      #059669,
+      #10b981,
+      #34d399);
+  animation-delay: 3s;
+}
+
+.role-badge.usuario svg,
+.role-badge.developer svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 2.3;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/*=========================================*
+  RESUMEN DEL PERFIL
+==========================================*/
+.profile-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.summary-wide {
+  width: 100%;
+}
+
+.summary-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/*=========================================*
+  TARJETAS DE RESUMEN
+==========================================*/
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--card-bg);
+  border: 1px solid var(--system-card-border);
+  box-shadow: var(--card-shadow);
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover-soft);
+}
+
+/* =========================================
+  MINI CARD DE CORREO
+========================================= */
+.summary-email {
+  background: var(--surface-highlight);
+  border-color: var(--border-highlight);
+}
+
+.summary-email .summary-icon {
+  background: var(--summary-email-icon-bg);
+}
+
+.summary-email .summary-icon svg {
+  color: var(--summary-email-icon-color);
+}
+
+/* =========================================
+  MINI CARD DE MIEMBRO
+========================================= */
+.summary-member {
+  background: var(--surface-secondary);
+  border-color: var(--border);
+}
+
+.summary-member .summary-icon {
+  background: var(--summary-member-icon-bg);
+}
+
+.summary-member .summary-icon svg {
+  color: var(--summary-member-icon-color);
+}
+
+/* =========================================
+  MINI CARD DE ESTADO
+========================================= */
+.summary-status {
+  background: var(--status-bg);
+  border-color: rgba(34, 197, 94, .22);
+}
+
+.summary-status .summary-icon {
+  background: var(--summary-status-icon-bg);
+}
+
+.summary-status .summary-icon svg {
+  color: var(--summary-status-icon-color);
+}
+
+.summary-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--card-icon-bg);
+  flex-shrink: 0;
+}
+
+.summary-icon svg {
+  width: 20px;
+  height: 20px;
+  color: var(--card-icon-color);
+}
+
+/* =========================================
+  CHECK DE ESTADO
+========================================= */
+.summary-status .summary-check {
+  background: var(--success-gradient);
+  border: 1px solid rgba(22, 163, 74, .20);
+}
+
+.summary-status .summary-check svg {
+  color: var(--status-color);
+}
+
+/* =========================================
+  CONTENIDO DE RESUMEN
+========================================= */
+.summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.summary-value {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* =========================================
+  CHECK
+========================================= */
+.summary-check {
+  margin-left: auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--success-bg);
+  flex-shrink: 0;
+}
+
+.summary-check svg {
+  width: 16px;
+  height: 16px;
+  color: var(--success);
+}
+
+/*=========================================*
+  PROFILE FOOTER
+==========================================*/
+.profile-footer {
+  position: relative;
+  width: calc(100% + 80px);
+  margin: 28px -40px 0;
+}
+
+.profile-footer-bg {
+  position: relative;
+  width: 100%;
+  height: 105px;
+  border-radius: 0 0 30px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  overflow: hidden;
+  background: var(--surface);
+  backdrop-filter: var(--glass-blur);
+}
+
+/*=========================================*
+  DEGRADADO DEL FOOTER
+==========================================*/
+.profile-footer-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg,
+      rgba(139, 92, 246, .20),
+      rgba(99, 102, 241, .14),
+      rgba(45, 212, 191, .18));
+  z-index: 0;
+}
+
+/*=========================================*
+  ONDA DEL FOOTER
+==========================================*/
+.footer-wave {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 55px;
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.footer-wave path {
+  fill: var(--surface);
+}
+
+/*=========================================*
+  ICONO DEL FOOTER
+==========================================*/
+.profile-footer-bg>i {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-footer-bg>i svg {
+  width: 18px;
+  height: 18px;
+  stroke: var(--icon-accent);
+}
+
+/*=========================================*
+  TEXTO DEL FOOTER
+==========================================*/
+.profile-footer-bg span {
+  position: relative;
+  z-index: 3;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transform: translateY(14px);
+}
+
+/*=========================================*
+  ICONO SPARKLES DEL FOOTER
+==========================================*/
+.footer-sparkles {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--icon-accent) !important;
+  transform: translateY(14px);
+}
+
+.footer-sparkles svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor !important;
+}
+
+/*=========================================*
+  CARD DERECHA
+==========================================*/
+.profile-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/*=========================================*
+  RESUMEN DEL CALENDARIO
+==========================================*/
+.calendar-summary {
+  margin-top: 22px;
+  padding: 22px;
+  border-radius: 22px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+.calendar-summary h3 {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 19px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+/*=========================================*
+  ESTADO VACÍO DE RESERVA
+==========================================*/
+.summary-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  padding: 20px 16px;
+  border-radius: 18px;
+  background: var(--summary-empty-bg);
+  border: 1px solid var(--summary-empty-border);
+}
+
+/*=========================================*
+  ICONO DEL ESTADO VACÍO 
+==========================================*/
+.summary-empty svg {
+  width: 46px;
+  height: 46px;
+  color: #d98f99;
+  stroke-width: 1.8;
+}
+
+/*=========================================*
+  TEXTO DEL ESTADO VACÍO
+==========================================*/
+.summary-empty p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--summary-empty-title);
+}
+
+.summary-empty span {
+  max-width: 260px;
+  line-height: 1.6;
+  font-size: 13px;
+  color: var(--summary-empty-text);
+}
+
+/*=========================================*
+  PRÓXIMA RESERVA*
+==========================================*/
+.reservation-summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+/* Icono */
+.reservation-summary-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(217, 143, 153, .16);
+}
+
+.reservation-summary-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke: #d98f99;
+}
+
+/*=========================================*
+  CONTENIDO DE LA RESERVA
+==========================================*/
+.reservation-summary-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reservation-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.reservation-location,
+.reservation-dates,
+.reservation-guests {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/*=========================================*
+  CALENDARIO
+==========================================*/
+.calendar-card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 30px;
+  min-height: fit-content;
+  border-radius: 30px;
+  background: var(--surface);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+/*=========================================*
+  ENCABEZADO
+==========================================*/
+.card-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.calendar-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 650;
+  color: var(--text);
+  text-align: center;
+}
+
+/*=========================================*
+  CONTENEDOR DEL CALENDARIO
+==========================================*/
+.calendar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 16px;
+  background: var(--surface-secondary);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+}
+
+/*=========================================*
+  DIVISOR
+==========================================*/
+.calendar-divider {
+  width: 100%;
+  max-width: 155px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg,
+      var(--primary),
+      var(--primary-dark));
+  margin: 6px auto 0;
+}
+
+/*=========================================*
+  DÍAS DE LA SEMANA
+==========================================*/
+.weekday {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/*=========================================*
+  DÍAS RESERVADOS
+==========================================*/
+.calendar-day {
+  border-radius: 50%;
+  transition: .25s ease;
+  color: var(--calendar-day-color);
+}
+
+.calendar-day.reserved {
+  background: rgba(139, 92, 246, .14);
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+/*=========================================*
+  GRID DEL CALENDARIO
+==========================================*/
+.weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 40px);
+  gap: 8px;
+  justify-content: center;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.calendar-grid {
+  grid-auto-rows: 40px;
+}
+
+.weekday,
+.calendar-day,
+.empty-day {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*=========================================*
+  DÍA ACTUAL
+==========================================*/
+.calendar-day.today {
+  background: linear-gradient(135deg, #e7a0a8, #d98f99);
+  color: white;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+/*=========================================
+  LAPTOPS PEQUEÑAS
+=========================================*/
+
+@media (max-width: 1200px) {
+
+  .profile-container {
+    gap: 28px;
+    padding: 30px 40px 35px;
+  }
+
+  .profile-card {
+    padding: 30px 30px 0;
+  }
+
+  .calendar-card {
+    padding: 30px;
+  }
+
+  .profile-footer {
+    width: calc(100% + 60px);
+    margin: 28px -30px 0;
+  }
+
+  /* Mini cards inferiores */
+  .summary-row .summary-card {
+    padding: 14px 16px;
+  }
+
+  .summary-row .summary-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+
+  .summary-row .summary-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+}
+
+/*=========================================
+  TABLETS
+=========================================*/
+
+@media (max-width: 992px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 15px 24px;
+  }
+
+  .logo-container {
+    justify-content: center;
+  }
+
+  .header-icons {
+    justify-content: center;
+  }
+
+  /* Subtitle */
+  .catalog-subtitle-bar {
+    justify-content: center;
+  }
+
+  .catalog-subtitle {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  /* Contenedor principal */
+  .profile-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 35px 24px 30px;
+  }
+
+  /* Perfil */
+  .profile-card {
+    padding: 30px 30px 0;
+  }
+
+  /* Sidebar */
+  .profile-sidebar {
+    width: 100%;
+  }
+
+  /* Información */
+  .summary-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Calendario */
+  .calendar-card {
+    padding: 28px;
+  }
+
+}
+
+/*=========================================
+  MÓVILES GRANDES
+=========================================*/
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 12px 18px;
+    height: auto;
+    gap: 14px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo {
+    height: 48px;
+  }
+
+  .titulo {
+    font-size: 24px;
+  }
+
+  /* Página */
+  .profile-container {
+    gap: 24px;
+  }
+
+  /* Perfil */
+  .profile-card {
+    padding: 26px 24px 0;
+    border-radius: 24px;
+  }
+
+  /* Título */
+  .profile-title {
+    font-size: 1.8rem;
+  }
+
+  .profile-name {
+    font-size: 26px;
+  }
+
+  /* Foto */
+  .profile-photo {
+    width: 130px;
+    height: 130px;
+  }
+
+  .profile-photo svg {
+    width: 62px;
+    height: 62px;
+  }
+
+  /* Resumen */
+  .summary-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  /* Sidebar */
+  .profile-sidebar {
+    gap: 20px;
+  }
+
+  /* Cards */
+  .calendar-card {
+    padding: 24px;
+    border-radius: 24px;
+  }
+
+  /* Próxima reserva */
+  .reservation-summary {
+    padding: 14px;
+  }
+
+  .profile-footer {
+    width: calc(100% + 48px);
+    margin: 24px -24px 0;
+  }
+
+  .profile-footer-bg {
+    height: 95px;
+    border-radius: 0 0 24px 24px;
+  }
+
+}
+
+/*=========================================
+  MÓVILES PEQUEÑOS
+=========================================*/
+
+@media (max-width: 576px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 12px;
+  }
+
+  .logo {
+    height: 48px;
+  }
+
+  .titulo {
+    font-size: 24px;
+  }
+
+  /* Página */
+  .profile-container {
+    gap: 18px;
+  }
+
+  /* Perfil */
+  .profile-card {
+    padding: 22px 20px 0;
+    border-radius: 20px;
+  }
+
+  /* Títulos */
+  .profile-title {
+    font-size: 1.6rem;
+  }
+
+  .profile-name {
+    font-size: 24px;
+  }
+
+  /* Foto */
+  .profile-photo {
+    width: 115px;
+    height: 115px;
+    margin-bottom: 22px;
+  }
+
+  .profile-photo svg {
+    width: 56px;
+    height: 56px;
+  }
+
+  /* Badges */
+  .role-badges {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .role-badge {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  /* Información */
+  .profile-info {
+    gap: 16px;
+  }
+
+  .summary-card {
+    padding: 16px;
+  }
+
+  /* Sidebar */
+  .profile-sidebar {
+    gap: 18px;
+  }
+
+  /* Calendario */
+  .calendar-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .calendar-title {
+    font-size: 24px;
+  }
+
+  .calendar-container {
+    padding: 18px 10px;
+    gap: 14px;
+    border-radius: 18px;
+  }
+
+  /* Calendario compacto */
+  .weekdays,
+  .calendar-grid {
+    grid-template-columns: repeat(7, 34px);
+    gap: 5px;
+  }
+
+  .calendar-grid {
+    grid-auto-rows: 34px;
+  }
+
+  .weekday,
+  .calendar-day,
+  .empty-day {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Próxima reserva */
+  .reservation-summary {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .reservation-summary-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .reservation-summary-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .profile-footer {
+    width: calc(100% + 40px);
+    margin: 22px -20px 0;
+  }
+
+  .profile-footer-bg {
+    height: 90px;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .profile-footer-bg span {
+    font-size: 13px;
+  }
+
+}
+
+/*=========================================
+  AJUSTE 360PX
+=========================================*/
+
+@media (max-width: 360px) {
+
+  .profile-container {
+    padding: 28px 12px 30px;
+    gap: 20px;
+  }
+
+  .profile-card,
+  .calendar-card {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .profile-title {
+    font-size: 1.5rem;
+  }
+
+  .profile-name {
+    font-size: 22px;
+  }
+
+  .profile-photo {
+    width: 105px;
+    height: 105px;
+  }
+
+  .summary-card {
+    padding: 14px;
+  }
+
+  .summary-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .summary-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Calendario */
+  .calendar-card {
+    padding: 16px;
+  }
+
+  .calendar-title {
+    font-size: 22px;
+  }
+
+  .calendar-container {
+    padding: 16px 6px;
+  }
+
+  .weekdays,
+  .calendar-grid {
+    grid-template-columns: repeat(7, 32px);
+    gap: 4px;
+  }
+
+  .calendar-grid {
+    grid-auto-rows: 32px;
+  }
+
+  .weekday,
+  .calendar-day,
+  .empty-day {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  .reservation-title {
+    font-size: 14px;
+  }
+
+  .reservation-location,
+  .reservation-dates,
+  .reservation-guests {
+    font-size: 12px;
+  }
+
+  .profile-footer {
+    width: calc(100% + 32px);
+    margin: 20px -16px 0;
+  }
+
+  .profile-footer-bg>i svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .profile-footer-bg span {
+    font-size: 11px;
+  }
+
+  .footer-sparkles svg {
+    width: 14px;
+    height: 14px;
+  }
+
+}

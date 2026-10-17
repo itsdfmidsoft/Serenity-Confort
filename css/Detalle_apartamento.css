@@ -1,0 +1,723 @@
+/*=========================================
+  HEADER PRINCIPAL / NAVBAR
+=========================================*/
+.navbar {
+  position: sticky;
+}
+
+/*=========================================
+  SUBTITLE NAVBAR
+=========================================*/
+.catalog-subtitle-bar {
+  margin-top: -15px;
+}
+
+.catalog-subtitle {
+  padding-left: 130px;
+}
+
+/* ==========================================
+  LAYOUT GENERAL
+========================================== */
+.page-layout {
+  width: 100%;
+}
+
+.property-layout {
+  max-width: 1300px;
+  margin: auto;
+  padding: 30px 60px 50px;
+}
+
+/* Cada fila principal del detalle */
+.property-header-row,
+.gallery-row,
+.details-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+/* Separación entre bloques */
+.property-header-row {
+  margin-bottom: 25px;
+  align-items: center;
+}
+
+.gallery-row {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.details-row {
+  margin-bottom: 30px;
+}
+
+.property-details {
+  min-width: 0;
+}
+
+/* ==========================================
+  HEADER DEL APARTAMENTO
+========================================== */
+.property-header {
+  display: grid;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  padding: 0 0 18px;
+  margin-bottom: 18px;
+}
+
+.property-info-card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 28px;
+  margin-bottom: 0;
+  border-radius: 24px;
+  background:
+    var(--property-card-bg) padding-box,
+    var(--property-card-border) border-box;
+  border: 1px solid transparent;
+  backdrop-filter: blur(14px);
+  box-shadow: var(--property-card-shadow);
+}
+
+.property-title {
+  display: inline-flex;
+  flex-direction: column;
+  width: fit-content;
+  position: relative;
+  font-size: 34px;
+  margin: 0;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.property-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 2px;
+  border-radius: 20px;
+  background: var(--property-title-line);
+}
+
+.property-location {
+  font-size: 14px;
+  margin: 0;
+  margin-top: 12px;
+  color: var(--text-secondary);
+}
+
+.rating-card {
+  display: flex;
+  justify-self: start;
+  width: 110px;
+  height: 90px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 18px;
+  background: var(--rating-bg);
+  border: 1px solid var(--rating-border);
+  box-shadow: var(--rating-shadow);
+}
+
+.rating-score {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.rating-text {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* ==========================================
+  GALERÍA
+========================================== */
+.gallery-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+}
+
+.gallery-main {
+  height: 420px;
+}
+
+.gallery-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: var(--gallery-shadow-main);
+  transition: 0.3s;
+}
+
+.gallery-main img:hover {
+  transform: scale(1.01);
+}
+
+.gallery-secondary {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 420px;
+}
+
+.gallery-secondary img {
+  width: 100%;
+  flex: 1;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: var(--gallery-shadow-secondary);
+  transition: 0.3s;
+}
+
+.gallery-secondary img:hover {
+  transform: scale(1.02);
+}
+
+.more-images {
+  flex: 1;
+  border-radius: 18px;
+  background: var(--gallery-overlay);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gallery-text);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.more-images:hover {
+  background: var(--gallery-overlay-hover);
+  transform: scale(1.02);
+}
+
+.more-images span {
+  transform: translateY(0);
+  transition: 0.3s;
+}
+
+.more-images:hover span {
+  transform: translateY(-2px);
+}
+
+.gallery-secondary img,
+.more-images {
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.gallery-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--modal-overlay);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  width: 85%;
+  max-height: 85vh;
+  background: var(--modal-bg);
+  color: var(--modal-text);
+  border-radius: 16px;
+  box-shadow: var(--modal-shadow);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.close-modal {
+  float: right;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-grid img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ==========================================
+  DETALLES
+========================================== */
+.details-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.property-details {
+  min-width: 0;
+}
+
+/* ==========================================
+  TABS
+========================================== */
+.tabs-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.tab-btn {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--tab-border);
+  background: var(--tab-bg);
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--tab-text);
+  transition:
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+  box-shadow: var(--tab-shadow);
+}
+
+.tab-btn:hover {
+  background: var(--tab-bg-hover);
+  border-color: var(--tab-border-hover);
+  box-shadow: var(--tab-shadow-hover);
+}
+
+.tab-btn.active {
+  background: var(--action-btn-bg);
+  color: var(--action-btn-text);
+  border: none;
+  box-shadow: var(--action-btn-shadow);
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.tab-content {
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: var(--tab-content-shadow);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+  SIDEBAR DE RESERVA
+========================================== */
+.booking-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.price-card {
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+
+.price {
+  font-size: 26px;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.reserve-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: var(--action-btn-bg);
+  color: var(--action-btn-text);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reserve-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--action-btn-shadow-hover);
+}
+
+/* ==========================================
+  UBICACIÓN
+========================================== */
+.location-card {
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.location-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.location-address {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.map-container {
+  margin-top: 10px;
+  height: 220px;
+  border-radius: 12px;
+  background: var(--map-bg);
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 240px;
+  border-radius: 12px;
+}
+
+/*=========================================
+  RESPONSIVE
+=========================================*/
+
+/*=========================================
+  LAPTOPS PEQUEÑAS
+=========================================*/
+
+@media (max-width:1200px) {
+
+  .navbar {
+    padding: 15px 40px;
+  }
+
+  .catalog-subtitle {
+    padding-left: 90px;
+  }
+
+  .property-layout {
+    padding: 20px 40px 35px;
+  }
+
+  .property-title {
+    font-size: 30px;
+  }
+
+}
+
+/*=========================================
+  TABLETS
+=========================================*/
+
+@media(max-width:992px) {
+
+  .navbar {
+    padding: 15px 24px;
+  }
+
+  .catalog-subtitle {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .property-layout {
+    padding: 20px 24px 30px;
+  }
+
+  .property-header-row,
+  .gallery-row,
+  .details-row {
+    gap: 20px;
+  }
+
+  /* Mantener título + rating en dos columnas */
+  .property-header-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  /* Galería y detalles sí pasan a una columna */
+  .gallery-row,
+  .details-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Sidebar debajo del contenido */
+
+  .booking-sidebar {
+    order: 2;
+  }
+
+  .location-card {
+    margin-top: 0;
+  }
+
+}
+
+/*=========================================
+  MÓVILES GRANDES
+=========================================*/
+
+@media(max-width:768px) {
+
+  /* ---------- Navbar ---------- */
+
+  .navbar {
+    padding: 12px 18px;
+    height: auto;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo {
+    height: 58px;
+  }
+
+  .titulo {
+    font-size: 30px;
+  }
+
+  .catalog-subtitle-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .catalog-subtitle {
+    padding-left: 0;
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .property-layout {
+    padding: 15px 18px 24px;
+  }
+
+  /* ---------- Header ---------- */
+
+  .property-header-row {
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .property-title {
+    font-size: 28px;
+  }
+
+  /* ---------- Galería ---------- */
+
+  .gallery-row {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-main {
+    height: 300px;
+  }
+
+  .gallery-secondary {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .gallery-secondary img,
+  .more-images {
+    height: 150px;
+    min-height: 150px;
+  }
+
+  /* ---------- Tabs ---------- */
+
+  .tabs-container {
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    flex: 1 1 calc(50% - 6px);
+    text-align: center;
+  }
+
+  /* ---------- Cards ---------- */
+
+  .property-info-card,
+  .tab-content,
+  .price-card,
+  .location-card {
+    padding: 16px;
+  }
+
+  /* ---------- Modal ---------- */
+
+  .modal-content {
+    width: 94%;
+    padding: 16px;
+  }
+
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* ---------- Mapa ---------- */
+
+  .map-container {
+    height: 200px;
+  }
+
+  .map-container iframe {
+    height: 200px;
+  }
+
+}
+
+/*=========================================
+  MÓVILES PEQUEÑOS
+=========================================*/
+
+@media(max-width:576px) {
+
+  .navbar {
+    padding: 12px;
+  }
+
+  .logo {
+    height: 48px;
+  }
+
+  .titulo {
+    font-size: 24px;
+  }
+
+  .catalog-subtitle-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .catalog-subtitle {
+    padding-left: 0;
+    text-align: center;
+    font-size: 11px;
+  }
+
+  .property-layout {
+    padding: 12px;
+  }
+
+  .property-title {
+    font-size: 24px;
+  }
+
+  .property-location {
+    font-size: 12px;
+  }
+
+  /* ---------- Header ---------- */
+  .property-header-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  /* ---------- Galería ---------- */
+
+  .gallery-main {
+    height: 240px;
+  }
+
+  .gallery-secondary {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-secondary img,
+  .more-images {
+    height: 140px;
+    min-height: 140px;
+  }
+
+  /* ---------- Tabs ---------- */
+
+  .tab-btn {
+    flex: 1 1 100%;
+  }
+
+  /* ---------- Precio ---------- */
+
+  .price {
+    font-size: 22px;
+  }
+
+  .reserve-btn {
+    font-size: .95rem;
+    padding: 10px;
+  }
+
+  /* ---------- Ubicación ---------- */
+
+  .location-title {
+    font-size: 15px;
+  }
+
+  .location-address {
+    font-size: 12px;
+  }
+
+  .map-container,
+  .map-container iframe {
+    height: 180px;
+  }
+
+  /* ---------- Footer ---------- */
+
+  .footer {
+    padding: 16px;
+  }
+
+  .footer p {
+    font-size: .85rem;
+  }
+
+}
