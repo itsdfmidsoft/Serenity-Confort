@@ -60,34 +60,34 @@ const apartments = [
     /*=========================================
       INFORMACIÓN DEL APARTAMENTO
     =========================================*/
-    coverImage: "/materialize/img/AP1 005.jpg",
+    coverImage: "../img/AP1 005.jpg",
 
     gallery: [
-      "/materialize/img/AP1 001.jpg",
-      "/materialize/img/AP1 002.jpg",
-      "/materialize/img/AP1 003.jpg",
-      "/materialize/img/AP1 004.jpg",
-      "/materialize/img/AP1 005.jpg",
-      "/materialize/img/AP1 006.jpg",
-      "/materialize/img/AP1 007.jpg",
-      "/materialize/img/AP1 008.jpg",
-      "/materialize/img/AP1 009.jpg",
-      "/materialize/img/AP1 010.jpg",
-      "/materialize/img/AP1 011.jpg",
-      "/materialize/img/AP1 013.jpg",
-      "/materialize/img/AP1 014.jpg",
-      "/materialize/img/AP1 015.jpg",
-      "/materialize/img/AP1 016.jpg",
-      "/materialize/img/AP1 017.jpg",
-      "/materialize/img/AP1 018.jpg",
-      "/materialize/img/AP1 019.jpg",
-      "/materialize/img/AP1 020.jpg",
-      "/materialize/img/AP1 021.jpg",
-      "/materialize/img/AP1 022.jpg",
-      "/materialize/img/AP1 023.jpg",
-      "/materialize/img/AP1 024.jpg",
-      "/materialize/img/AP1 025.jpg",
-      "/materialize/img/AP1 026.jpg"
+      "../img/AP1 001.jpg",
+      "../img/AP1 002.jpg",
+      "../img/AP1 003.jpg",
+      "../img/AP1 004.jpg",
+      "../img/AP1 005.jpg",
+      "../img/AP1 006.jpg",
+      "../img/AP1 007.jpg",
+      "../img/AP1 008.jpg",
+      "../img/AP1 009.jpg",
+      "../img/AP1 010.jpg",
+      "../img/AP1 011.jpg",
+      "../img/AP1 013.jpg",
+      "../img/AP1 014.jpg",
+      "../img/AP1 015.jpg",
+      "../img/AP1 016.jpg",
+      "../img/AP1 017.jpg",
+      "../img/AP1 018.jpg",
+      "../img/AP1 019.jpg",
+      "../img/AP1 020.jpg",
+      "../img/AP1 021.jpg",
+      "../img/AP1 022.jpg",
+      "../img/AP1 023.jpg",
+      "../img/AP1 024.jpg",
+      "../img/AP1 025.jpg",
+      "../img/AP1 026.jpg"
     ],
 
     services: [
@@ -159,15 +159,15 @@ const apartments = [
     /*=========================================
       INFORMACIÓN
     =========================================*/
-    coverImage: "/materialize/img/AP2 Suite 001.jpg",
+    coverImage: "../img/AP2 Suite 001.jpg",
 
     gallery: [
-      "/materialize/img/AP2 Suite 001.jpg",
-      "/materialize/img/AP2 Suite 002.jpg",
-      "/materialize/img/AP2 Suite 003.jpg",
-      "/materialize/img/AP2 Suite 004.avif",
-      "/materialize/img/AP2 Suite 005.webp",
-      "/materialize/img/AP2 Suite 006.jpeg"
+      "../img/AP2 Suite 001.jpg",
+      "../img/AP2 Suite 002.jpg",
+      "../img/AP2 Suite 003.jpg",
+      "../img/AP2 Suite 004.avif",
+      "../img/AP2 Suite 005.webp",
+      "../img/AP2 Suite 006.jpeg"
     ],
 
     services: [

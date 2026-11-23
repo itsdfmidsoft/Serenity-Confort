@@ -280,7 +280,7 @@ function createReservationCard(reservation) {
         reservation.apartmentImage ||
         apartment?.coverImage ||
         apartment?.image ||
-        "/materialize/img/AP1 005.jpg";
+        "../img/AP1 005.jpg";
 
     const status =
         getReservationStatus(reservation);
